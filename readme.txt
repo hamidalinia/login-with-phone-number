@@ -2,7 +2,7 @@
 Contributors: glboy
 Requires at least: 5.9
 Tested up to: 7.1
-Stable tag: 1.8.81
+Stable tag: 1.8.82
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: otp login, phone number login, sms verification, otp verification, passwordless login
@@ -189,6 +189,9 @@ Through the Patchstack Vulnerability Disclosure Program: [Report a vulnerability
 5. Compatible with WooCommerce checkout
 
 == Changelog ==
+
+= 1.8.82 =
+* New: clearer PRO upgrade notice on the plugin's own settings pages (names the premium gateways, direct "Get PRO" button) and a "Go PRO" link in the plugins list. Nothing in the free plugin is locked or removed.
 
 = 1.8.81 =
 * New: optional "Connect to AI" page that links to the free Webruno CRM plugin on WordPress.org (AI assistant access via MCP and CRM sync). One permanently dismissible notice on the main settings page, shown only to administrators a week after first use and never if Webruno CRM is already installed. Nothing is installed or sent anywhere automatically.

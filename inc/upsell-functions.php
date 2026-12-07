@@ -149,11 +149,20 @@ trait Upsell_Functions
         ?>
         <div class="notice notice-info lwp-upgrade-notice">
             <p>
-                <?php esc_html_e('Want a branded login form, custom registration fields and premium SMS gateways? See what PRO adds.', 'login-with-phone-number'); ?>
-                <a class="button button-primary" href="<?php echo esc_url($compare); ?>"><?php esc_html_e('Compare Free vs PRO', 'login-with-phone-number'); ?></a>
+                <?php esc_html_e('Need Twilio, WhatsApp, MSG91 or Vonage for your OTP messages? PRO adds 15+ premium SMS gateways, custom registration fields and priority support.', 'login-with-phone-number'); ?>
+                <a class="button button-primary" href="<?php echo esc_url($this->lwp_pro_url('admin-notice')); ?>" target="_blank" rel="noopener"><?php esc_html_e('Get PRO', 'login-with-phone-number'); ?></a>
+                <a class="button" href="<?php echo esc_url($compare); ?>"><?php esc_html_e('Compare Free vs PRO', 'login-with-phone-number'); ?></a>
                 <a href="<?php echo esc_url($hide); ?>"><?php esc_html_e('Hide for 30 days', 'login-with-phone-number'); ?></a>
             </p>
         </div>
         <?php
+    }
+    function lwp_plugin_action_links($links)
+    {
+        if (class_exists(LWP_PRO::class)) {
+            return $links;
+        }
+        $links[] = '<a href="' . esc_url($this->lwp_pro_url('plugins-list')) . '" target="_blank" rel="noopener" style="font-weight:600;color:#d63638;">' . esc_html__('Go PRO', 'login-with-phone-number') . '</a>';
+        return $links;
     }
 }

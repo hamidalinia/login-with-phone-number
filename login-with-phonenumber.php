@@ -3,7 +3,7 @@
 Plugin Name: OTP Login With Phone Number, OTP Verification
 Plugin URI: https://idehweb.com/product/login-with-phone-number-in-wordpress/
 Description: Passwordless OTP login for WordPress. Login or register with phone number via SMS or Firebase. Compatible with WooCommerce. GDPR-compliant.
-Version: 1.8.81
+Version: 1.8.82
 Author: Hamid Alinia - idehweb
 Author URI: https://idehweb.com/
 Text Domain: login-with-phone-number
@@ -53,6 +53,7 @@ class idehwebLwp
         add_action('admin_footer', array($this, 'admin_footer'));
         add_action('admin_notices', array($this, 'check_sms_gateway_configuration_notice'));
         add_action('admin_notices', array($this, 'lwp_upgrade_notice'));
+        add_filter('plugin_action_links_' . plugin_basename(__FILE__), array($this, 'lwp_plugin_action_links'));
         add_action('admin_init', array($this, 'lwp_maybe_hide_upsell'));
         add_action('admin_notices', array($this, 'lwp_webruno_notice'), 20);
         add_action('admin_init', array($this, 'lwp_maybe_hide_webruno_notice'));
