@@ -2,7 +2,7 @@
 Contributors: glboy
 Requires at least: 5.9
 Tested up to: 7.1
-Stable tag: 1.8.83
+Stable tag: 1.8.84
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: otp login, phone number login, sms verification, otp verification, passwordless login
@@ -63,9 +63,7 @@ Works seamlessly with WordPress and is fully compatible with WooCommerce login, 
 * 2Factor
 * Textlocal
 * Vonage
-* SMS.ir
-* MelliPayamak
-* FarazSMS
+* Mshastra
 
 ---
 
@@ -189,6 +187,9 @@ Through the Patchstack Vulnerability Disclosure Program: [Report a vulnerability
 5. Compatible with WooCommerce checkout
 
 == Changelog ==
+
+= 1.8.84 =
+* Updated the gateway names shown in the Free vs PRO comparison and the PRO gateway list.
 
 = 1.8.83 =
 * Maintenance release: version bump, no functional changes.
