@@ -2,7 +2,7 @@
 Contributors: glboy
 Requires at least: 5.9
 Tested up to: 7.1
-Stable tag: 1.8.86
+Stable tag: 1.8.87
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: otp login, phone number login, sms verification, otp verification, passwordless login
@@ -260,6 +260,10 @@ Through the Patchstack Vulnerability Disclosure Program: [Report a vulnerability
 5. Compatible with WooCommerce checkout
 
 == Changelog ==
+
+= 1.8.87 =
+* New: per-IP limit on OTP code requests (default 10 per hour, configurable in settings, 0 disables) to protect SMS credits from spam. Use the idehweb_lwp_client_ip filter if your site is behind a proxy.
+* Updated the translation template (POT) with all current strings. Tip: save your translations in wp-content/languages/plugins/ so plugin updates never overwrite them.
 
 = 1.8.86 =
 * Maintenance release: version bump, no functional changes.

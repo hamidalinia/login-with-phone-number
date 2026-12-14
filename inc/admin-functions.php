@@ -837,6 +837,17 @@ trait Admin_Functions
 
     }
 
+    function setting_idehweb_otp_ip_limit()
+    {
+        $options = get_option('idehweb_lwp_settings');
+
+        if (!isset($options['idehweb_otp_ip_limit'])) $options['idehweb_otp_ip_limit'] = '10';
+
+        echo '<input type="number" min="0" max="1000" name="idehweb_lwp_settings[idehweb_otp_ip_limit]" class="regular-text" value="' . esc_attr($options['idehweb_otp_ip_limit']) . '" />
+		<p class="description">' . esc_html__('max code requests per IP address per hour (protects your SMS credits from spam). 0 = no limit', 'login-with-phone-number') . '</p>';
+
+    }
+
     function setting_idehweb_login_message()
     {
         $options = get_option('idehweb_lwp_settings');
@@ -1203,6 +1214,7 @@ trait Admin_Functions
         add_settings_field('idehweb_redirect_url', __('Enter redirect url', 'login-with-phone-number'), array(&$this, 'setting_idehweb_url_redirect'), 'idehweb-lwp', 'idehweb-lwp', ['label_for' => '', 'class' => 'ilwplabel lwp-tab-general-settings']);
         add_settings_field('idehweb_length_of_activation_code', __('Enter length of activation code', 'login-with-phone-number'), array(&$this, 'setting_idehweb_length_of_activation_code'), 'idehweb-lwp', 'idehweb-lwp', ['label_for' => '', 'class' => 'ilwplabel lwp-tab-general-settings']);
         add_settings_field('idehweb_otp_max_attempts', __('Max OTP attempts', 'login-with-phone-number'), array(&$this, 'setting_idehweb_otp_max_attempts'), 'idehweb-lwp', 'idehweb-lwp', ['label_for' => '', 'class' => 'ilwplabel lwp-tab-general-settings']);
+        add_settings_field('idehweb_otp_ip_limit', __('Max OTP requests per IP (per hour)', 'login-with-phone-number'), array(&$this, 'setting_idehweb_otp_ip_limit'), 'idehweb-lwp', 'idehweb-lwp', ['label_for' => '', 'class' => 'ilwplabel lwp-tab-general-settings']);
         add_settings_field('idehweb_login_message', __('Enter login message', 'login-with-phone-number'), array(&$this, 'setting_idehweb_login_message'), 'idehweb-lwp', 'idehweb-lwp', ['label_for' => '', 'class' => 'ilwplabel lwp-tab-general-settings']);
         add_settings_field('idehweb_use_phone_number_for_username', __('use phone number for username', 'login-with-phone-number'), array(&$this, 'idehweb_use_phone_number_for_username'), 'idehweb-lwp', 'idehweb-lwp', ['label_for' => '', 'class' => 'ilwplabel lwp-tab-general-settings']);
         add_settings_field('idehweb_default_username', __('Default username', 'login-with-phone-number'), array(&$this, 'setting_default_username'), 'idehweb-lwp', 'idehweb-lwp', ['label_for' => '', 'class' => 'ilwplabel related_to_upnfu lwp-tab-general-settings']);

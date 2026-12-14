@@ -507,6 +507,21 @@ trait Helper_Functions
         $options = get_option('idehweb_lwp_settings');
 
 
+        // Per-IP limit on code requests (protects SMS credits from spammers using many numbers).
+        $ip_limit = isset($options['idehweb_otp_ip_limit']) ? (int) $options['idehweb_otp_ip_limit'] : 10;
+        $ip_key = '';
+        $ip_count = 0;
+        if ($ip_limit > 0) {
+            $ip = apply_filters('idehweb_lwp_client_ip', isset($_SERVER['REMOTE_ADDR']) ? sanitize_text_field(wp_unslash($_SERVER['REMOTE_ADDR'])) : '');
+            if ($ip !== '') {
+                $ip_key = 'lwp_ipgen_' . md5($ip);
+                $ip_count = (int) get_transient($ip_key);
+                if ($ip_count >= $ip_limit) {
+                    return false; // too many codes sent to this IP in the last hour
+                }
+            }
+        }
+
         $last = (int) get_user_meta($user_id, 'activation_code_timestamp', true);
         if ($last && (time() - $last) < 30) {
             return false; // min 30s between codes
@@ -517,6 +532,7 @@ trait Helper_Functions
             return false; // max 5 codes/hour/user
         }
         set_transient($gen_key, $gen_count + 1, HOUR_IN_SECONDS);
+        if ($ip_key !== '') set_transient($ip_key, $ip_count + 1, HOUR_IN_SECONDS); // count only codes that are really sent
 
         if (!isset($options['idehweb_length_of_activation_code'])) $options['idehweb_length_of_activation_code'] = '6';
 //        $six_digit_random_number = wp_rand(100000, 999999);

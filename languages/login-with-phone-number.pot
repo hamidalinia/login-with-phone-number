@@ -1,1007 +1,1445 @@
-#, fuzzy
+# Copyright (C) Login with phone number
 msgid ""
 msgstr ""
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 "Project-Id-Version: Login with phone number\n"
-"POT-Creation-Date: 2024-07-10 09:39+0330\n"
-"PO-Revision-Date: 2024-07-10 09:38+0330\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"POT-Creation-Date: 2026-12-14 00:00+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.1\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: login-with-phonenumber.php\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Domain: login-with-phone-number\n"
 
-#: gateways/class-lwp-custom-api.php:125
-msgid "Phone number is invalid"
-msgstr ""
-
-#: gateways/class-lwp-custom-api.php:128
-msgid "Invalid API key"
-msgstr ""
-
-#: gateways/class-lwp-custom-api.php:131
-msgid "Cannot send SMS to landline phone numbers"
-msgstr ""
-
-#: gateways/class-lwp-custom-api.php:134
-msgid "Api error"
-msgstr ""
-
-#: login-with-phonenumber.php:121
-msgid "Personal Information"
-msgstr ""
-
-#: login-with-phonenumber.php:125
-msgid "phone_number"
-msgstr ""
-
-#: login-with-phonenumber.php:185
-msgid "Enable custom styles"
-msgstr ""
-
-#: login-with-phonenumber.php:186
-msgid "Enable fix position"
-msgstr ""
-
-#: login-with-phonenumber.php:187
-msgid "Enable auto pop up form"
-msgstr ""
-
-#: login-with-phonenumber.php:188
-msgid "Disable close (X) button"
-msgstr ""
-
-#: login-with-phonenumber.php:192
-msgid "Logo"
-msgstr ""
-
-#: login-with-phonenumber.php:193
-msgid "Fix background"
-msgstr ""
-
-#: login-with-phonenumber.php:194
-msgid "fix background opacity"
-msgstr ""
-
-#: login-with-phonenumber.php:195
-msgid "fix background size"
-msgstr ""
-
-#: login-with-phonenumber.php:198
-msgid "Primary button"
-msgstr ""
-
-#: login-with-phonenumber.php:199 login-with-phonenumber.php:1408
-msgid "button background color"
-msgstr ""
-
-#: login-with-phonenumber.php:200 login-with-phonenumber.php:1438
-msgid "button border color"
-msgstr ""
-
-#: login-with-phonenumber.php:201
-msgid "button border radius"
-msgstr ""
-
-#: login-with-phonenumber.php:202
-msgid "button border width"
-msgstr ""
-
-#: login-with-phonenumber.php:203 login-with-phonenumber.php:1479
-msgid "button text color"
-msgstr ""
-
-#: login-with-phonenumber.php:204
-msgid "button padding"
-msgstr ""
-
-#: login-with-phonenumber.php:207
-msgid "Secondary button"
-msgstr ""
-
-#: login-with-phonenumber.php:209 login-with-phonenumber.php:1490
-msgid "secondary button background color"
-msgstr ""
-
-#: login-with-phonenumber.php:210 login-with-phonenumber.php:1500
-msgid "secondary button border color"
-msgstr ""
-
-#: login-with-phonenumber.php:211
-msgid "secondary button border radius"
-msgstr ""
-
-#: login-with-phonenumber.php:212
-msgid "secondary button border width"
-msgstr ""
-
-#: login-with-phonenumber.php:213 login-with-phonenumber.php:1528
-msgid "secondary button text color"
-msgstr ""
-
-#: login-with-phonenumber.php:216
-msgid "Inputs"
-msgstr ""
-
-#: login-with-phonenumber.php:218 login-with-phonenumber.php:1538
-msgid "input background color"
-msgstr ""
-
-#: login-with-phonenumber.php:219 login-with-phonenumber.php:1548
-msgid "input border color"
-msgstr ""
-
-#: login-with-phonenumber.php:220
-msgid "input border radius"
-msgstr ""
-
-#: login-with-phonenumber.php:221
-msgid "input border width"
-msgstr ""
-
-#: login-with-phonenumber.php:222 login-with-phonenumber.php:1585
-msgid "input text color"
-msgstr ""
-
-#: login-with-phonenumber.php:223
-msgid "input padding"
-msgstr ""
-
-#: login-with-phonenumber.php:224 login-with-phonenumber.php:1593
-msgid "input placeholder color"
-msgstr ""
-
-#: login-with-phonenumber.php:226
-msgid "Box"
-msgstr ""
-
-#: login-with-phonenumber.php:227 login-with-phonenumber.php:1602
-msgid "box background color"
-msgstr ""
-
-#: login-with-phonenumber.php:230
-msgid "Labels"
-msgstr ""
-
-#: login-with-phonenumber.php:231 login-with-phonenumber.php:1622
-#: login-with-phonenumber.php:1678
-msgid "label text color"
-msgstr ""
-
-#: login-with-phonenumber.php:232
-msgid "label font size"
-msgstr ""
-
-#: login-with-phonenumber.php:235
-msgid "Titles"
-msgstr ""
-
-#: login-with-phonenumber.php:236
-msgid "title color"
-msgstr ""
-
-#: login-with-phonenumber.php:237
-msgid "title font size"
-msgstr ""
-
-#: login-with-phonenumber.php:244
-msgid "Enable phone number login"
-msgstr ""
-
-#: login-with-phonenumber.php:252
-msgid "Enter your website url"
-msgstr ""
-
-#: login-with-phonenumber.php:254
-msgid "Enter api key"
-msgstr ""
-
-#: login-with-phonenumber.php:255
-msgid "Country code accepted in front"
-msgstr ""
-
-#: login-with-phonenumber.php:256
-msgid "Default Country"
-msgstr ""
-
-#: login-with-phonenumber.php:259
-msgid "Buy credit here"
-msgstr ""
-
-#: login-with-phonenumber.php:261
-msgid "use custom sms gateway"
-msgstr ""
-
-#: login-with-phonenumber.php:262
-msgid "sms default gateway"
-msgstr ""
-
-#: login-with-phonenumber.php:264
-msgid "Firebase api"
-msgstr ""
-
-#: login-with-phonenumber.php:265
-msgid "Firebase config"
-msgstr ""
-
-#: login-with-phonenumber.php:267
-msgid "Custom api url"
-msgstr ""
-
-#: login-with-phonenumber.php:268
-msgid "Custom api method"
-msgstr ""
-
-#: login-with-phonenumber.php:269
-msgid "Custom api header"
-msgstr ""
-
-#: login-with-phonenumber.php:270
-msgid "Custom api body"
-msgstr ""
-
-#: login-with-phonenumber.php:271
-msgid "Custom api sms text"
-msgstr ""
-
-#: login-with-phonenumber.php:274
-msgid "Enable email login"
-msgstr ""
-
-#: login-with-phonenumber.php:275
-msgid "Force to get email after phone number"
-msgstr ""
-
-#: login-with-phonenumber.php:278
-msgid "Enable user registration"
-msgstr ""
-
-#: login-with-phonenumber.php:279
-msgid "Enable password login"
-msgstr ""
-
-#: login-with-phonenumber.php:280
-msgid "Enter redirect url"
-msgstr ""
-
-#: login-with-phonenumber.php:281
-msgid "Enter login message"
-msgstr ""
-
-#: login-with-phonenumber.php:282
-msgid "use phone number for username"
-msgstr ""
-
-#: login-with-phonenumber.php:283 login-with-phonenumber.php:2674
-msgid "Default username"
-msgstr ""
-
-#: login-with-phonenumber.php:284 login-with-phonenumber.php:2685
-msgid "Default nickname"
-msgstr ""
-
-#: login-with-phonenumber.php:285
-msgid "Enable timer"
-msgstr ""
-
-#: login-with-phonenumber.php:286 login-with-phonenumber.php:2136
-msgid "Timer count"
-msgstr ""
-
-#: login-with-phonenumber.php:287
-msgid "Enable accept term & conditions"
-msgstr ""
-
-#: login-with-phonenumber.php:288
-msgid "Text of term & conditions part"
-msgstr ""
-
-#: login-with-phonenumber.php:289
-msgid "Link of term & conditions"
-msgstr ""
-
-#: login-with-phonenumber.php:290
-msgid "Check term & conditions by default?"
-msgstr ""
-
-#: login-with-phonenumber.php:291
-msgid "Default Role"
-msgstr ""
-
-#: login-with-phonenumber.php:294
-msgid "Shortcode and Template Tag"
-msgstr ""
-
-#: login-with-phonenumber.php:295
-msgid "Enable online support"
-msgstr ""
-
-#: login-with-phonenumber.php:297
-msgid "Disable automatic placeholder"
-msgstr ""
-
-#: login-with-phonenumber.php:298
-msgid "Enable localization"
-msgstr ""
-
-#: login-with-phonenumber.php:299
-msgid "Title of login form (with phone number)"
-msgstr ""
-
-#: login-with-phonenumber.php:300
-msgid "Title of login form (with email)"
-msgstr ""
-
-#: login-with-phonenumber.php:301
-msgid "Placeholder of phone number field"
-msgstr ""
-
-#: login-with-phonenumber.php:310 login-with-phonenumber.php:311
+#: inc/admin-functions.php:11 inc/admin-functions.php:12
 msgid "login setting"
 msgstr ""
 
-#: login-with-phonenumber.php:317 login-with-phonenumber.php:1088
+#: inc/admin-functions.php:18 inc/admin-functions.php:1691
 msgid "Style settings"
 msgstr ""
 
-#: login-with-phonenumber.php:317
+#: inc/admin-functions.php:18
 msgid "Style Settings"
 msgstr ""
 
-#: login-with-phonenumber.php:318
+#: inc/admin-functions.php:19 inc/admin-functions.php:19
 msgid "Text & localization"
 msgstr ""
 
-#: login-with-phonenumber.php:319
-msgid "Add-ons"
-msgstr ""
-
-#: login-with-phonenumber.php:355 login-with-phonenumber.php:1047
-msgid "1. create a page and name it login or register or what ever"
-msgstr ""
-
-#: login-with-phonenumber.php:357 login-with-phonenumber.php:1048
-msgid ""
-"2. copy this shortcode <code>[idehweb_lwp]</code> and paste in the page you "
-"created at step 1"
-msgstr ""
-
-#: login-with-phonenumber.php:360 login-with-phonenumber.php:1049
-msgid ""
-"3. now, that is your login page. check your login page with other device or "
-"browser that you are not logged in!"
-msgstr ""
-
-#: login-with-phonenumber.php:363 login-with-phonenumber.php:1052
-msgid "for more information visit: "
-msgstr ""
-
-#. Plugin Name of the plugin/theme
-#: login-with-phonenumber.php:364 login-with-phonenumber.php:3100
-msgid "Login with phone number"
-msgstr ""
-
-#: login-with-phonenumber.php:369
-msgid "got it"
-msgstr ""
-
-#: login-with-phonenumber.php:377
-msgid "Login with phone number settings"
-msgstr ""
-
-#: login-with-phonenumber.php:382 login-with-phonenumber.php:1093
-#: login-with-phonenumber.php:1134 login-with-phonenumber.php:1175
-msgid "Settings saved."
-msgstr ""
-
-#: login-with-phonenumber.php:398 login-with-phonenumber.php:1109
-#: login-with-phonenumber.php:1150
-msgid "Save Changes"
-msgstr ""
-
-#: login-with-phonenumber.php:416
-msgid "Please, Answer us to help you setup this plugin:"
-msgstr ""
-
-#: login-with-phonenumber.php:422
-msgid "My website users come from special countries"
-msgstr ""
-
-#: login-with-phonenumber.php:426
-msgid "My website users come from one country"
-msgstr ""
-
-#: login-with-phonenumber.php:431
-msgid "I am working internationally, my website users come from many countries"
-msgstr ""
-
-#: login-with-phonenumber.php:438 login-with-phonenumber.php:460
-#: login-with-phonenumber.php:477
-msgid "Back"
-msgstr ""
-
-#: login-with-phonenumber.php:441
-msgid "Please, Choose the countries your users come from:"
-msgstr ""
-
-#: login-with-phonenumber.php:480
-msgid "Use international gateways like Firebase, Twilio or..."
-msgstr ""
-
-#: login-with-phonenumber.php:482
-msgid ""
-"You can even use multiple gateways at once. So you let your customers to "
-"choose the gateway they want to get sms from."
-msgstr ""
-
-#: login-with-phonenumber.php:484
-msgid "Firebase is free."
-msgstr ""
-
-#: login-with-phonenumber.php:486
-msgid "Also you can buy other sms gateways from add-ons part."
-msgstr ""
-
-#: login-with-phonenumber.php:831
-msgid "Your Credit:"
-msgstr ""
-
-#: login-with-phonenumber.php:860
-msgid "Buy"
-msgstr ""
-
-#: login-with-phonenumber.php:1057
-msgid "got it "
-msgstr ""
-
-#: login-with-phonenumber.php:1129
-msgid "Localization settings"
-msgstr ""
-
-#: login-with-phonenumber.php:1170
-msgid "Gateways"
-msgstr ""
-
-#: login-with-phonenumber.php:1181
-msgid ""
-"This plugin is working with firebase by default. but you can use other SMS "
-"gateways. below you can download gateways and install beside \"Login with "
-"phone number\" plugin. You should install both plugins."
-msgstr ""
-
-#: login-with-phonenumber.php:1367
-msgid "I want user login with email"
-msgstr ""
-
-#: login-with-phonenumber.php:1377
-msgid "I want user enter email after verifying phone number"
-msgstr ""
-
-#: login-with-phonenumber.php:1395
-msgid "enable custom styles"
-msgstr ""
-
-#: login-with-phonenumber.php:1418
-msgid "value between 0 - 1"
-msgstr ""
-
-#: login-with-phonenumber.php:1428
-msgid "ex: cover, contain, 100%, 100px ..."
-msgstr ""
-
-#: login-with-phonenumber.php:1449 login-with-phonenumber.php:1459
-#: login-with-phonenumber.php:1469 login-with-phonenumber.php:1510
-#: login-with-phonenumber.php:1519 login-with-phonenumber.php:1557
-#: login-with-phonenumber.php:1567 login-with-phonenumber.php:1577
-msgid "0px 0px 0px 0px"
-msgstr ""
-
-#: login-with-phonenumber.php:1612
-msgid "13px"
-msgstr ""
-
-#: login-with-phonenumber.php:1642 login-with-phonenumber.php:1666
+#: inc/admin-functions.php:107 inc/admin-functions.php:1006
 msgid "Select an image"
 msgstr ""
 
-#: login-with-phonenumber.php:1687
+#: inc/admin-functions.php:120
+msgid "value between 0 - 1"
+msgstr ""
+
+#: inc/admin-functions.php:129
+msgid "ex: cover, contain, 100%, 100px ..."
+msgstr ""
+
+#: inc/admin-functions.php:138 inc/admin-functions.php:1145
+msgid "button border color"
+msgstr ""
+
+#: inc/admin-functions.php:150 inc/admin-functions.php:160 inc/admin-functions.php:171
+msgid "0px 0px 0px 0px"
+msgstr ""
+
+#: inc/admin-functions.php:182 inc/admin-functions.php:1153
+msgid "secondary button background color"
+msgstr ""
+
+#: inc/admin-functions.php:191 inc/admin-functions.php:1154
+msgid "secondary button border color"
+msgstr ""
+
+#: inc/admin-functions.php:222 inc/admin-functions.php:1157
+msgid "secondary button text color"
+msgstr ""
+
+#: inc/admin-functions.php:231 inc/admin-functions.php:1162
+msgid "input background color"
+msgstr ""
+
+#: inc/admin-functions.php:241 inc/admin-functions.php:1163
+msgid "input border color"
+msgstr ""
+
+#: inc/admin-functions.php:267 inc/admin-functions.php:1166
+msgid "input text color"
+msgstr ""
+
+#: inc/admin-functions.php:285 inc/admin-functions.php:1168
+msgid "input placeholder color"
+msgstr ""
+
+#: inc/admin-functions.php:294 inc/admin-functions.php:1171
+msgid "box background color"
+msgstr ""
+
+#: inc/admin-functions.php:304 inc/admin-functions.php:322 inc/admin-functions.php:1175
+msgid "label text color"
+msgstr ""
+
+#: inc/admin-functions.php:313
+msgid "13px"
+msgstr ""
+
+#: inc/admin-functions.php:331
 msgid "20px"
 msgstr ""
 
-#: login-with-phonenumber.php:1695
-msgid "enable localization"
-msgstr ""
-
-#: login-with-phonenumber.php:1704
-msgid "Turn off automatic placeholder based on country"
-msgstr ""
-
-#: login-with-phonenumber.php:1716 login-with-phonenumber.php:1727
-#: login-with-phonenumber.php:2993 login-with-phonenumber.php:3076
-msgid "Login / register"
-msgstr ""
-
-#: login-with-phonenumber.php:1737
-msgid "If empty, a valid example number for the selected country will be shown"
-msgstr ""
-
-#: login-with-phonenumber.php:1750
+#: inc/admin-functions.php:345
 msgid "I want user login with phone number"
 msgstr ""
 
-#: login-with-phonenumber.php:1760
-msgid "I want to enable registration"
+#: inc/admin-functions.php:399
+msgid "Hide country code selector (for local-only sites)"
 msgstr ""
 
-#: login-with-phonenumber.php:1774
-msgid "I want user login with password too"
+#: inc/admin-functions.php:400
+msgid "Make sure you set a Default Country above — with the selector hidden, all numbers will be treated as that country. If left empty, it defaults to the US."
 msgstr ""
 
-#: login-with-phonenumber.php:1784
-msgid "I want form shows on page in fix position"
-msgstr ""
-
-#: login-with-phonenumber.php:1794
-msgid ""
-"I want the form shows automatically with out clicking any button, also you "
-"can use class \"lwp-open-form\""
-msgstr ""
-
-#: login-with-phonenumber.php:1804
-msgid ""
-"I want disable closing action and (x) button on pop up and force user to "
-"login"
-msgstr ""
-
-#: login-with-phonenumber.php:1814
-msgid "I want online support be active"
-msgstr ""
-
-#: login-with-phonenumber.php:1825
-msgid "I want to use custom gateways"
-msgstr ""
-
-#: login-with-phonenumber.php:1836
-msgid "Firebase (Google)"
-msgstr ""
-
-#: login-with-phonenumber.php:1837
-msgid "Custom (Config Your Gateway)"
-msgstr ""
-
-#: login-with-phonenumber.php:1870
-msgid "enter your Twilio account SID"
-msgstr ""
-
-#: login-with-phonenumber.php:1880
-msgid "enter your Twilio auth token"
-msgstr ""
-
-#: login-with-phonenumber.php:1890
-msgid "enter your Twilio phone number"
-msgstr ""
-
-#: login-with-phonenumber.php:1900
-msgid "enter your Zenziva user key"
-msgstr ""
-
-#: login-with-phonenumber.php:1910
-msgid "enter your Zenziva pass key"
-msgstr ""
-
-#: login-with-phonenumber.php:1920 login-with-phonenumber.php:1931
-msgid "enter your Infobip pass key"
-msgstr ""
-
-#: login-with-phonenumber.php:1941
-msgid "enter your Infobip sender"
-msgstr ""
-
-#: login-with-phonenumber.php:1952
-msgid "enter Firebase api"
-msgstr ""
-
-#: login-with-phonenumber.php:1952
-msgid "Firebase config help - documentation"
-msgstr ""
-
-#: login-with-phonenumber.php:1967
-msgid "enter Firebase config"
-msgstr ""
-
-#: login-with-phonenumber.php:2046
-msgid "enter custom url"
-msgstr ""
-
-#: login-with-phonenumber.php:2046
-msgid "Custom config help - documentation"
-msgstr ""
-
-#: login-with-phonenumber.php:2070
-msgid "enter request method"
-msgstr ""
-
-#: login-with-phonenumber.php:2081
-msgid "enter header of request in json"
-msgstr ""
-
-#: login-with-phonenumber.php:2093
-msgid "enter body of request in json"
-msgstr ""
-
-#: login-with-phonenumber.php:2104
-msgid "enter smstext , you can use ${code}"
-msgstr ""
-
-#: login-with-phonenumber.php:2114
-msgid "I want to set phone number as username and nickname"
-msgstr ""
-
-#: login-with-phonenumber.php:2124
-msgid ""
-"I want to enable timer after user entered phone number and clicked on submit"
-msgstr ""
-
-#: login-with-phonenumber.php:2146
-msgid ""
-"I want to show some terms & conditions for user to accept it, when he/she "
-"wants to register "
-msgstr ""
-
-#: login-with-phonenumber.php:2154 login-with-phonenumber.php:2925
-#: login-with-phonenumber.php:3316
-msgid "By submitting, you agree to the Terms and Privacy Policy"
-msgstr ""
-
-#: login-with-phonenumber.php:2157
-msgid "enter term and condition accepting text"
-msgstr ""
-
-#: login-with-phonenumber.php:2164
-msgid "#"
-msgstr ""
-
-#: login-with-phonenumber.php:2167
-msgid "enter term and condition link"
-msgstr ""
-
-#: login-with-phonenumber.php:2176
-msgid "Accept/Check by default. "
-msgstr ""
-
-#: login-with-phonenumber.php:2199
-msgid "Choose a country..."
-msgstr ""
-
-#: login-with-phonenumber.php:2216 login-with-phonenumber.php:2235
-msgid "Authenticate"
-msgstr ""
-
-#: login-with-phonenumber.php:2216 login-with-phonenumber.php:2235
-msgid "activate sms login"
-msgstr ""
-
-#: login-with-phonenumber.php:2218 login-with-phonenumber.php:3126
-#: login-with-phonenumber.php:3390
-msgid "Activate"
-msgstr ""
-
-#: login-with-phonenumber.php:2218
-msgid "activate account"
-msgstr ""
-
-#: login-with-phonenumber.php:2250
+#: inc/admin-functions.php:412
 msgid "enter api key"
 msgstr ""
 
-#: login-with-phonenumber.php:2277
+#: inc/admin-functions.php:424
+msgid "Firebase - Google"
+msgstr ""
+
+#: inc/admin-functions.php:425
+msgid "Custom (Config Your Gateway)"
+msgstr ""
+
+#: inc/admin-functions.php:426 gateways/lwp-kwtsms/lwp-kwtsms.php:26 gateways/lwp-kwtsms/lwp-kwtsms.php:35
+msgid "kwtSMS"
+msgstr ""
+
+#: inc/admin-functions.php:427 gateways/lwp-webruno/lwp-webruno.php:27 gateways/lwp-webruno/lwp-webruno.php:36
+msgid "Webruno"
+msgstr ""
+
+#: inc/admin-functions.php:428
+msgid "Drpayamak (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:429
+msgid "Kavenegar (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:431
+msgid "Twilio (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:432
+msgid "Msg91 (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:433
+msgid "Whatsapp Meta (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:434
+msgid "Ultramsg - Whatsapp third-party (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:435
+msgid "Telegram (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:436
+msgid "Alibabacloud (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:437
+msgid "2factor (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:438
+msgid "Farazsms (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:439
+msgid "Mellipayamak (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:440
+msgid "SMS.ir (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:441
+msgid "MessageBird (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:442
+msgid "Mshastra (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:443
+msgid "Netgsm (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:444
+msgid "Taqnyat (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:445
+msgid "Textlocal (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:446
+msgid "Trustsignal (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:447
+msgid "Vonage (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:448
+msgid "System default"
+msgstr ""
+
+#: inc/admin-functions.php:497
+msgid "enter Firebase api"
+msgstr ""
+
+#: inc/admin-functions.php:497
+msgid "Firebase config help - documentation"
+msgstr ""
+
+#: inc/admin-functions.php:518
+msgid "Enter Firebase config"
+msgstr ""
+
+#: inc/admin-functions.php:637
+msgid "Choose a country..."
+msgstr ""
+
+#: inc/admin-functions.php:647
+msgid "Ex: 9120539945"
+msgstr ""
+
+#: inc/admin-functions.php:654
+msgid "Authenticate"
+msgstr ""
+
+#: inc/admin-functions.php:654
+msgid "Activate SMS login"
+msgstr ""
+
+#: inc/admin-functions.php:656 inc/frontend-functions.php:349 inc/frontend-functions.php:748
+msgid "Activate"
+msgstr ""
+
+#: inc/admin-functions.php:656
+msgid "Activate account"
+msgstr ""
+
+#: inc/admin-functions.php:685
+msgid "enter custom url"
+msgstr ""
+
+#: inc/admin-functions.php:685
+msgid "Custom config help - documentation"
+msgstr ""
+
+#: inc/admin-functions.php:709
+msgid "enter request method"
+msgstr ""
+
+#: inc/admin-functions.php:720
+msgid "enter header of request in json"
+msgstr ""
+
+#: inc/admin-functions.php:732
+msgid "enter body of request in json"
+msgstr ""
+
+#: inc/admin-functions.php:743
+msgid "enter smstext , you can use ${code}"
+msgstr ""
+
+#: inc/admin-functions.php:756
+msgid "I want user login with email"
+msgstr ""
+
+#: inc/admin-functions.php:767
+msgid "I want user enter email after verifying phone number"
+msgstr ""
+
+#: inc/admin-functions.php:779
+msgid "I want to enable registration"
+msgstr ""
+
+#: inc/admin-functions.php:801
+msgid "I want user login with password too"
+msgstr ""
+
+#: inc/admin-functions.php:814
 msgid "enter redirect url"
 msgstr ""
 
-#: login-with-phonenumber.php:2287
+#: inc/admin-functions.php:825
+msgid "enter length of activation code"
+msgstr ""
+
+#: inc/admin-functions.php:836
+msgid "max wrong OTP attempts before the code is invalidated and user must request a new one"
+msgstr ""
+
+#: inc/admin-functions.php:847
+msgid "max code requests per IP address per hour (protects your SMS credits from spam). 0 = no limit"
+msgstr ""
+
+#: inc/admin-functions.php:856
 msgid "enter login message"
 msgstr ""
 
-#: login-with-phonenumber.php:2581
-msgid ""
-"make a page and name it login, put the shortcode inside it, now you have a "
-"login page!"
+#: inc/admin-functions.php:867
+msgid "I want to set phone number as username and nickname"
 msgstr ""
 
-#: login-with-phonenumber.php:2583
-msgid ""
-"if you are logged in, we do not show you any form, so after using shortcode "
-"in a page, just check it where you are not logged in, like other browsers!"
+#: inc/admin-functions.php:879 inc/admin-functions.php:1220
+msgid "Default username"
 msgstr ""
 
-#: login-with-phonenumber.php:2584
-msgid ""
-"For showing metas of user for example in profile page, like: showing phone "
-"number, username, email, nicename"
+#: inc/admin-functions.php:890 inc/admin-functions.php:1221
+msgid "Default nickname"
 msgstr ""
 
-#: login-with-phonenumber.php:2586
-msgid ""
-"For verifying your customer email, after login/register with email, you can "
-"use this shortcode: "
+#: inc/admin-functions.php:901
+msgid "I want to enable timer after user entered phone number and clicked on submit"
 msgstr ""
 
-#: login-with-phonenumber.php:2588
-msgid "Need more help?"
+#: inc/admin-functions.php:911 inc/admin-functions.php:1223
+msgid "Timer count"
 msgstr ""
 
-#: login-with-phonenumber.php:2647
+#: inc/admin-functions.php:923
+msgid "I want to show some terms & conditions for user to accept it, when he/she wants to register "
+msgstr ""
+
+#: inc/admin-functions.php:931 inc/frontend-functions.php:273 inc/frontend-functions.php:442
+msgid "By submitting, you agree to the {terms_link} and {privacy_link}"
+msgstr ""
+
+#: inc/admin-functions.php:934
+msgid "use {terms_link} and {privacy_link} in your text — they will be replaced with the actual Terms and Privacy Policy links"
+msgstr ""
+
+#: inc/admin-functions.php:941
+msgid "#"
+msgstr ""
+
+#: inc/admin-functions.php:944
+msgid "enter term and condition link"
+msgstr ""
+
+#: inc/admin-functions.php:951
+msgid "enter privacy policy link"
+msgstr ""
+
+#: inc/admin-functions.php:959
+msgid "Accept/Check by default. "
+msgstr ""
+
+#: inc/admin-functions.php:973
 msgid "select default role"
 msgstr ""
 
-#: login-with-phonenumber.php:2704
-msgid "Check credit"
+#: inc/admin-functions.php:1016
+msgid "I want disable closing action and (x) button on pop up and force user to login"
 msgstr ""
 
-#: login-with-phonenumber.php:2708
-msgid "Refresh"
+#: inc/admin-functions.php:1026
+msgid "I want the form shows automatically with out clicking any button, also you can use class \"lwp-open-form\""
 msgstr ""
 
-#: login-with-phonenumber.php:2803
-msgid "please wait..."
+#: inc/admin-functions.php:1038
+msgid "I want form shows on page in fix position"
 msgstr ""
 
-#: login-with-phonenumber.php:2807
-msgid "running recaptcha..."
+#: inc/admin-functions.php:1048
+msgid "I want the login/register form to show on all pages"
 msgstr ""
 
-#: login-with-phonenumber.php:2967
-msgid "login"
+#: inc/admin-functions.php:1067
+msgid "Warning: To enable login via phone number, you need to activate an SMS gateway. For a more efficient and cost-effective solution, consider using the WhatsApp OTP gateway. Check out our WhatsApp packages for more details. %1$sClick here to configure your gateway settings.%2$s"
 msgstr ""
 
-#: login-with-phonenumber.php:2998 login-with-phonenumber.php:4747
-msgid "Phone number"
+#: inc/admin-functions.php:1130
+msgid "Enable custom styles"
 msgstr ""
 
-#: login-with-phonenumber.php:3033 login-with-phonenumber.php:3094
-#: login-with-phonenumber.php:3371
-msgid "Submit"
+#: inc/admin-functions.php:1131
+msgid "Show login/register form in all pages"
 msgstr ""
 
-#: login-with-phonenumber.php:3039
-msgid "Login with email"
+#: inc/admin-functions.php:1132
+msgid "Enable fix position"
 msgstr ""
 
-#: login-with-phonenumber.php:3080 login-with-phonenumber.php:3366
-msgid "Your email:"
+#: inc/admin-functions.php:1133
+msgid "Enable auto pop up form"
 msgstr ""
 
-#: login-with-phonenumber.php:3082 login-with-phonenumber.php:3368
-msgid "Please enter your email"
+#: inc/admin-functions.php:1134
+msgid "Disable close (X) button"
 msgstr ""
 
-#: login-with-phonenumber.php:3111 login-with-phonenumber.php:3377
-msgid "Activation"
+#: inc/admin-functions.php:1137
+msgid "Logo"
 msgstr ""
 
-#: login-with-phonenumber.php:3121 login-with-phonenumber.php:3386
-msgid "Security code"
+#: inc/admin-functions.php:1138
+msgid "Fix background"
 msgstr ""
 
-#: login-with-phonenumber.php:3129 login-with-phonenumber.php:3394
-msgid "Send code again"
+#: inc/admin-functions.php:1139
+msgid "fix background opacity"
 msgstr ""
 
-#: login-with-phonenumber.php:3134 login-with-phonenumber.php:3272
-msgid "Change phone number?"
+#: inc/admin-functions.php:1140
+msgid "fix background size"
 msgstr ""
 
-#: login-with-phonenumber.php:3137 login-with-phonenumber.php:3275
-#: login-with-phonenumber.php:3399
-msgid "Change email?"
+#: inc/admin-functions.php:1143
+msgid "Primary button"
 msgstr ""
 
-#: login-with-phonenumber.php:3151 login-with-phonenumber.php:3675
-#: login-with-phonenumber.php:3755
-msgid "Update password"
+#: inc/admin-functions.php:1144 inc/admin-functions.php:1822
+msgid "button background color"
 msgstr ""
 
-#: login-with-phonenumber.php:3212
-msgid "Enter new password:"
+#: inc/admin-functions.php:1146
+msgid "button border radius"
 msgstr ""
 
-#: login-with-phonenumber.php:3214
-msgid "Please choose a password"
+#: inc/admin-functions.php:1147
+msgid "button border width"
 msgstr ""
 
-#: login-with-phonenumber.php:3219
-msgid "Update"
+#: inc/admin-functions.php:1148 inc/admin-functions.php:1832
+msgid "button text color"
 msgstr ""
 
-#: login-with-phonenumber.php:3227
-msgid "Enter password"
+#: inc/admin-functions.php:1149
+msgid "button padding"
 msgstr ""
 
-#: login-with-phonenumber.php:3256
-msgid "Your password:"
+#: inc/admin-functions.php:1151
+msgid "Secondary button"
 msgstr ""
 
-#: login-with-phonenumber.php:3258
-msgid "Please enter your password"
+#: inc/admin-functions.php:1155
+msgid "secondary button border radius"
 msgstr ""
 
-#: login-with-phonenumber.php:3263
-msgid "Login"
+#: inc/admin-functions.php:1156
+msgid "secondary button border width"
 msgstr ""
 
-#: login-with-phonenumber.php:3266
-msgid "Forgot password"
+#: inc/admin-functions.php:1160
+msgid "Inputs"
 msgstr ""
 
-#: login-with-phonenumber.php:3459 login-with-phonenumber.php:3587
-#: login-with-phonenumber.php:4356 login-with-phonenumber.php:4368
+#: inc/admin-functions.php:1164
+msgid "input border radius"
+msgstr ""
+
+#: inc/admin-functions.php:1165
+msgid "input border width"
+msgstr ""
+
+#: inc/admin-functions.php:1167
+msgid "input padding"
+msgstr ""
+
+#: inc/admin-functions.php:1170
+msgid "Box"
+msgstr ""
+
+#: inc/admin-functions.php:1174
+msgid "Labels"
+msgstr ""
+
+#: inc/admin-functions.php:1176
+msgid "label font size"
+msgstr ""
+
+#: inc/admin-functions.php:1179
+msgid "Titles"
+msgstr ""
+
+#: inc/admin-functions.php:1180
+msgid "title color"
+msgstr ""
+
+#: inc/admin-functions.php:1181
+msgid "title font size"
+msgstr ""
+
+#: inc/admin-functions.php:1188
+msgid "Enable phone number login"
+msgstr ""
+
+#: inc/admin-functions.php:1190
+msgid "Enter api key"
+msgstr ""
+
+#: inc/admin-functions.php:1191
+msgid "Country code accepted in front"
+msgstr ""
+
+#: inc/admin-functions.php:1192
+msgid "Default Country"
+msgstr ""
+
+#: inc/admin-functions.php:1193
+msgid "Hide country prefix"
+msgstr ""
+
+#: inc/admin-functions.php:1194
+msgid "Store numbers with country code"
+msgstr ""
+
+#: inc/admin-functions.php:1196
+msgid "sms default gateway"
+msgstr ""
+
+#: inc/admin-functions.php:1198
+msgid "Firebase api"
+msgstr ""
+
+#: inc/admin-functions.php:1199
+msgid "Firebase config"
+msgstr ""
+
+#: inc/admin-functions.php:1200
+msgid "Custom api url"
+msgstr ""
+
+#: inc/admin-functions.php:1201
+msgid "Custom api method"
+msgstr ""
+
+#: inc/admin-functions.php:1202
+msgid "Custom api header"
+msgstr ""
+
+#: inc/admin-functions.php:1203
+msgid "Custom api body"
+msgstr ""
+
+#: inc/admin-functions.php:1204
+msgid "Custom api sms text"
+msgstr ""
+
+#: inc/admin-functions.php:1208
+msgid "Enable email login"
+msgstr ""
+
+#: inc/admin-functions.php:1209
+msgid "Force to get email after phone number"
+msgstr ""
+
+#: inc/admin-functions.php:1212
+msgid "Enable user registration"
+msgstr ""
+
+#: inc/admin-functions.php:1213
+msgid "Enable password login"
+msgstr ""
+
+#: inc/admin-functions.php:1214
+msgid "Enter redirect url"
+msgstr ""
+
+#: inc/admin-functions.php:1215
+msgid "Enter length of activation code"
+msgstr ""
+
+#: inc/admin-functions.php:1216
+msgid "Max OTP attempts"
+msgstr ""
+
+#: inc/admin-functions.php:1217
+msgid "Max OTP requests per IP (per hour)"
+msgstr ""
+
+#: inc/admin-functions.php:1218
+msgid "Enter login message"
+msgstr ""
+
+#: inc/admin-functions.php:1219
+msgid "use phone number for username"
+msgstr ""
+
+#: inc/admin-functions.php:1222
+msgid "Enable timer"
+msgstr ""
+
+#: inc/admin-functions.php:1225
+msgid "Enable accept term & conditions"
+msgstr ""
+
+#: inc/admin-functions.php:1226
+msgid "Text of term & conditions part"
+msgstr ""
+
+#: inc/admin-functions.php:1227
+msgid "Link of term & conditions"
+msgstr ""
+
+#: inc/admin-functions.php:1228
+msgid "Link of privacy policy"
+msgstr ""
+
+#: inc/admin-functions.php:1229
+msgid "Check term & conditions by default?"
+msgstr ""
+
+#: inc/admin-functions.php:1231
+msgid "Default Role"
+msgstr ""
+
+#: inc/admin-functions.php:1234
+msgid "Shortcode and Template Tag"
+msgstr ""
+
+#: inc/admin-functions.php:1235
+msgid "Enable online support"
+msgstr ""
+
+#: inc/admin-functions.php:1236
+msgid "Enable usage tracking"
+msgstr ""
+
+#: inc/admin-functions.php:1238
+msgid "Disable automatic placeholder"
+msgstr ""
+
+#: inc/admin-functions.php:1239
+msgid "Enable localization"
+msgstr ""
+
+#: inc/admin-functions.php:1240
+msgid "Title of login form (with phone number)"
+msgstr ""
+
+#: inc/admin-functions.php:1241
+msgid "Title of login form (with email)"
+msgstr ""
+
+#: inc/admin-functions.php:1242
+msgid "Placeholder of phone number field"
+msgstr ""
+
+#: inc/admin-functions.php:1243
+msgid "Firebase option title"
+msgstr ""
+
+#: inc/admin-functions.php:1244
+msgid "Custom option title"
+msgstr ""
+
+#: inc/admin-functions.php:1288 inc/admin-functions.php:1644
+msgid "1. create a page and name it login or register or what ever"
+msgstr ""
+
+#: inc/admin-functions.php:1290 inc/admin-functions.php:1645
+msgid "2. copy this shortcode <code>[idehweb_lwp]</code> and paste in the page you created at step 1"
+msgstr ""
+
+#: inc/admin-functions.php:1293 inc/admin-functions.php:1646
+msgid "3. now, that is your login page. check your login page with other device or browser that you are not logged in!"
+msgstr ""
+
+#: inc/admin-functions.php:1296 inc/admin-functions.php:1649
+msgid "for more information visit: "
+msgstr ""
+
+#: inc/admin-functions.php:1297 inc/frontend-functions.php:647
+msgid "Login with phone number"
+msgstr ""
+
+#: inc/admin-functions.php:1302
+msgid "got it"
+msgstr ""
+
+#: inc/admin-functions.php:1310
+msgid "Login with phone number settings"
+msgstr ""
+
+#: inc/admin-functions.php:1318 inc/admin-functions.php:1699 inc/admin-functions.php:1757
+msgid "Settings saved."
+msgstr ""
+
+#: inc/admin-functions.php:1333
+msgid "General"
+msgstr ""
+
+#: inc/admin-functions.php:1335
+msgid "Gateway"
+msgstr ""
+
+#: inc/admin-functions.php:1337
+msgid "Form"
+msgstr ""
+
+#: inc/admin-functions.php:1339
+msgid "Installation"
+msgstr ""
+
+#: inc/admin-functions.php:1342
+msgid "documentation"
+msgstr ""
+
+#: inc/admin-functions.php:1361 inc/admin-functions.php:1720 inc/admin-functions.php:1779
+msgid "Save Changes"
+msgstr ""
+
+#: inc/admin-functions.php:1379
+msgid "Please, Answer us to help you setup this plugin:"
+msgstr ""
+
+#: inc/admin-functions.php:1385
+msgid "My website users come from special countries"
+msgstr ""
+
+#: inc/admin-functions.php:1389
+msgid "My website users come from one country"
+msgstr ""
+
+#: inc/admin-functions.php:1394
+msgid "I am working internationally, my website users come from many countries"
+msgstr ""
+
+#: inc/admin-functions.php:1401 inc/admin-functions.php:1423 inc/admin-functions.php:1440
+msgid "Back"
+msgstr ""
+
+#: inc/admin-functions.php:1404
+msgid "Please, Choose the countries your users come from:"
+msgstr ""
+
+#: inc/admin-functions.php:1443
+msgid "Use international gateways like Firebase, Twilio or..."
+msgstr ""
+
+#: inc/admin-functions.php:1445
+msgid "You can even use multiple gateways at once. So you let your customers to choose the gateway they want to get sms from."
+msgstr ""
+
+#: inc/admin-functions.php:1447
+msgid "Firebase is free."
+msgstr ""
+
+#: inc/admin-functions.php:1449
+msgid "Also you can buy other sms gateways from add-ons part."
+msgstr ""
+
+#: inc/admin-functions.php:1654
+msgid "got it "
+msgstr ""
+
+#: inc/admin-functions.php:1749
+msgid "Localization settings"
+msgstr ""
+
+#: inc/admin-functions.php:1796
+msgid "Login With Phone Number"
+msgstr ""
+
+#: inc/admin-functions.php:1811
+msgid "enable custom styles"
+msgstr ""
+
+#: inc/admin-functions.php:1841
+msgid "Store numbers with country code?"
+msgstr ""
+
+#: inc/admin-functions.php:1842
+msgid "Only disable this if your site serves users from a single country. Make sure a default country is selected above."
+msgstr ""
+
+#: inc/admin-functions.php:1853
+msgid "I want online support be active"
+msgstr ""
+
+#: inc/admin-functions.php:1873
+msgid "Help improve this plugin by enabling anonymous usage tracking (Microsoft Clarity)."
+msgstr ""
+
+#: inc/admin-functions.php:1875
+msgid "We only track usage on this plugin’s admin pages. No visitor or personal data is collected."
+msgstr ""
+
+#: inc/admin-functions.php:1886
+msgid "Turn off automatic placeholder based on country"
+msgstr ""
+
+#: inc/admin-functions.php:1898
+msgid "enable localization"
+msgstr ""
+
+#: inc/admin-functions.php:1912 inc/admin-functions.php:1926 inc/frontend-functions.php:517
+msgid "Login / register"
+msgstr ""
+
+#: inc/admin-functions.php:1937
+msgid "If empty, a valid example number for the selected country will be shown"
+msgstr ""
+
+#: inc/admin-functions.php:1948 inc/admin-functions.php:1958
+msgid "Show firebase title when use multiple gateway"
+msgstr ""
+
+#: inc/admin-functions.php:1965 inc/upsell-functions.php:69
+msgid "PRO"
+msgstr ""
+
+#: inc/ajax-handlers.php:62 inc/ajax-handlers.php:218 inc/ajax-handlers.php:620
 msgid "phone number is wrong!"
 msgstr ""
 
-#: login-with-phonenumber.php:3479 login-with-phonenumber.php:3493
-#: login-with-phonenumber.php:3980 login-with-phonenumber.php:4193
+#: inc/ajax-handlers.php:80
+msgid "This phone number cannot be used to log in. Please contact the site administrator."
+msgstr ""
+
+#: inc/ajax-handlers.php:99 inc/ajax-handlers.php:113 inc/ajax-handlers.php:446
 msgid "users can not register!"
 msgstr ""
 
-#: login-with-phonenumber.php:3524
+#: inc/ajax-handlers.php:147
 msgid "This username is already registered."
 msgstr ""
 
-#: login-with-phonenumber.php:3531 login-with-phonenumber.php:4001
-#: login-with-phonenumber.php:4214
+#: inc/ajax-handlers.php:154 inc/ajax-handlers.php:466 inc/ajax-handlers.php:549
 msgid "This email address is already registered."
 msgstr ""
 
-#: login-with-phonenumber.php:3576
+#: inc/ajax-handlers.php:196 inc/ajax-handlers.php:558 inc/ajax-handlers.php:1101
+msgid "Please wait a little before requesting a new code."
+msgstr ""
+
+#: inc/ajax-handlers.php:207
 msgid "Sms sent successfully!"
 msgstr ""
 
-#: login-with-phonenumber.php:3626 login-with-phonenumber.php:3720
-#: login-with-phonenumber.php:3847
-msgid "Please enter correct phone number"
-msgstr ""
-
-#: login-with-phonenumber.php:3633 login-with-phonenumber.php:3727
-#: login-with-phonenumber.php:3854
-msgid "Email is wrong!"
-msgstr ""
-
-#: login-with-phonenumber.php:3647 login-with-phonenumber.php:3712
-#: login-with-phonenumber.php:3869
-msgid "Please enter correct user ID"
-msgstr ""
-
-#: login-with-phonenumber.php:3656 login-with-phonenumber.php:3736
-msgid "User not found!"
-msgstr ""
-
-#: login-with-phonenumber.php:3789
+#: inc/ajax-handlers.php:254 inc/ajax-handlers.php:274
 msgid "Password is incorrect!"
 msgstr ""
 
-#: login-with-phonenumber.php:3797
+#: inc/ajax-handlers.php:259
+msgid "Too many attempts. Try again later."
+msgstr ""
+
+#: inc/ajax-handlers.php:283
 msgid "Redirecting..."
 msgstr ""
 
-#: login-with-phonenumber.php:3909 login-with-phonenumber.php:3940
+#: inc/ajax-handlers.php:335 inc/ajax-handlers.php:1052
+msgid "Please enter correct phone number"
+msgstr ""
+
+#: inc/ajax-handlers.php:342 inc/ajax-handlers.php:1064
+msgid "Email is wrong!"
+msgstr ""
+
+#: inc/ajax-handlers.php:363
+msgid "Password is required"
+msgstr ""
+
+#: inc/ajax-handlers.php:368
+msgid "Password too short"
+msgstr ""
+
+#: inc/ajax-handlers.php:399
 msgid "Password set successfully! redirecting..."
 msgstr ""
 
-#: login-with-phonenumber.php:3917 login-with-phonenumber.php:3948
+#: inc/ajax-handlers.php:406
 msgid "User not found"
 msgstr ""
 
-#: login-with-phonenumber.php:4037 login-with-phonenumber.php:4083
+#: inc/ajax-handlers.php:502 inc/ajax-handlers.php:568
 msgid "Email sent successfully!"
 msgstr ""
 
-#: login-with-phonenumber.php:4045 login-with-phonenumber.php:4097
+#: inc/ajax-handlers.php:510 inc/ajax-handlers.php:575
 msgid "email is wrong!"
 msgstr ""
 
-#: login-with-phonenumber.php:4170
-msgid "your activation code: "
-msgstr ""
-
-#: login-with-phonenumber.php:4228 login-with-phonenumber.php:4243
-msgid "Logged in, redirecting..."
-msgstr ""
-
-#: login-with-phonenumber.php:4337
-msgid "secod is required!"
-msgstr ""
-
-#: login-with-phonenumber.php:4387
-msgid "activation code is expired!"
-msgstr ""
-
-#: login-with-phonenumber.php:4401 login-with-phonenumber.php:4473
-msgid "entered code is wrong!"
-msgstr ""
-
-#: login-with-phonenumber.php:4416 login-with-phonenumber.php:4460
-#: login-with-phonenumber.php:4539
-msgid "loading..."
-msgstr ""
-
-#: login-with-phonenumber.php:4419 login-with-phonenumber.php:4463
-msgid "wrong"
-msgstr ""
-
-#: login-with-phonenumber.php:4429
-msgid "activation_code is empty!"
-msgstr ""
-
-#: login-with-phonenumber.php:4484 login-with-phonenumber.php:4559
-msgid "user does not exist!"
-msgstr ""
-
-#: login-with-phonenumber.php:4505
+#: inc/ajax-handlers.php:527 inc/ajax-handlers.php:931
 msgid "user is not logged in!"
 msgstr ""
 
-#: login-with-phonenumber.php:4514
+#: inc/ajax-handlers.php:596
+msgid "activation code (secod) is required!"
+msgstr ""
+
+#: inc/ajax-handlers.php:655
+msgid "activation code timestamp is missing or invalid."
+msgstr ""
+
+#: inc/ajax-handlers.php:669
+msgid "activation code is expired!"
+msgstr ""
+
+#: inc/ajax-handlers.php:700 inc/ajax-handlers.php:768 inc/ajax-handlers.php:899
+msgid "entered code is wrong!"
+msgstr ""
+
+#: inc/ajax-handlers.php:711 inc/ajax-handlers.php:779
+msgid "Phone number mismatch. Verification failed."
+msgstr ""
+
+#: inc/ajax-handlers.php:739 inc/ajax-handlers.php:741 inc/ajax-handlers.php:745
+msgid "loading..."
+msgstr ""
+
+#: inc/ajax-handlers.php:749 inc/ajax-handlers.php:815 inc/ajax-handlers.php:887
+msgid "wrong"
+msgstr ""
+
+#: inc/ajax-handlers.php:830
+msgid "Too many wrong attempts. Please request a new code and try again."
+msgstr ""
+
+#: inc/ajax-handlers.php:837
+msgid "activation_code is empty!"
+msgstr ""
+
+#: inc/ajax-handlers.php:909 inc/ajax-handlers.php:1011
+msgid "user does not exist!"
+msgstr ""
+
+#: inc/ajax-handlers.php:940
 msgid "email is not entered!"
 msgstr ""
 
-#: login-with-phonenumber.php:4531
+#: inc/ajax-handlers.php:961
+msgid "Too many attempts. Please request a new code."
+msgstr ""
+
+#: inc/ajax-handlers.php:982
 msgid "There is problem with activating user."
 msgstr ""
 
-#: login-with-phonenumber.php:4549
+#: inc/ajax-handlers.php:1002
 msgid "Activation code is not correct!"
 msgstr ""
 
-#: login-with-phonenumber.php:4589
-msgid "Wrong username or password."
+#: inc/ajax-handlers.php:1078
+msgid "Please enter correct user ID"
 msgstr ""
 
-#: login-with-phonenumber.php:4592
-msgid " successful, redirecting..."
+#: inc/ajax-handlers.php:1086
+msgid "User not found!"
 msgstr ""
 
-#: login-with-phonenumber.php:4748
+#: inc/ajax-handlers.php:1108 inc/frontend-functions.php:773
+msgid "Update password"
+msgstr ""
+
+#: inc/ajax-handlers.php:1130
+msgid "Nonce is required."
+msgstr ""
+
+#: inc/ajax-handlers.php:1139
+msgid "Invalid nonce. Please refresh the page and try again."
+msgstr ""
+
+#: inc/ajax-handlers.php:1147
+msgid "No countries selected."
+msgstr ""
+
+#: inc/ajax-handlers.php:1154
+msgid "No gateways selected."
+msgstr ""
+
+#: inc/ajax-handlers.php:1162
+msgid "Invalid countries data format."
+msgstr ""
+
+#: inc/ajax-handlers.php:1169
+msgid "Invalid gateways data format."
+msgstr ""
+
+#: inc/ajax-handlers.php:1200
+msgid "Countries and gateways saved successfully."
+msgstr ""
+
+#: inc/frontend-functions.php:41
+msgid "Sign in"
+msgstr ""
+
+#: inc/frontend-functions.php:43
+msgid "Close"
+msgstr ""
+
+#: inc/frontend-functions.php:58
+msgid "Personal Information"
+msgstr ""
+
+#: inc/frontend-functions.php:62
+msgid "phone_number"
+msgstr ""
+
+#: inc/frontend-functions.php:162
+msgid "please wait..."
+msgstr ""
+
+#: inc/frontend-functions.php:166
+msgid "running recaptcha..."
+msgstr ""
+
+#: inc/frontend-functions.php:325 inc/frontend-functions.php:622
+msgid "Your email:"
+msgstr ""
+
+#: inc/frontend-functions.php:327 inc/frontend-functions.php:624
+msgid "Please enter your email"
+msgstr ""
+
+#: inc/frontend-functions.php:330 inc/frontend-functions.php:575 inc/frontend-functions.php:641
+msgid "Submit"
+msgstr ""
+
+#: inc/frontend-functions.php:336 inc/frontend-functions.php:731
+msgid "Activation"
+msgstr ""
+
+#: inc/frontend-functions.php:345 inc/frontend-functions.php:741
+msgid "Security code"
+msgstr ""
+
+#: inc/frontend-functions.php:353 inc/frontend-functions.php:751
+msgid "Send code again"
+msgstr ""
+
+#: inc/frontend-functions.php:358 inc/frontend-functions.php:759 inc/frontend-functions.php:898
+msgid "Change email?"
+msgstr ""
+
+#: inc/frontend-functions.php:489
+msgid "login"
+msgstr ""
+
+#: inc/frontend-functions.php:522 inc/helper-functions.php:457
+msgid "Phone number"
+msgstr ""
+
+#: inc/frontend-functions.php:540 inc/frontend-functions.php:632
+msgid "Terms"
+msgstr ""
+
+#: inc/frontend-functions.php:541 inc/frontend-functions.php:633
+msgid "Privacy Policy"
+msgstr ""
+
+#: inc/frontend-functions.php:581
+msgid "Login with email"
+msgstr ""
+
+#: inc/frontend-functions.php:659
+msgid "Update data"
+msgstr ""
+
+#: inc/frontend-functions.php:722 inc/frontend-functions.php:842
+msgid "Update"
+msgstr ""
+
+#: inc/frontend-functions.php:756 inc/frontend-functions.php:895
+msgid "Change phone number?"
+msgstr ""
+
+#: inc/frontend-functions.php:835
+msgid "Enter new password:"
+msgstr ""
+
+#: inc/frontend-functions.php:837
+msgid "Please choose a password"
+msgstr ""
+
+#: inc/frontend-functions.php:850
+msgid "Enter password"
+msgstr ""
+
+#: inc/frontend-functions.php:879
+msgid "Your password:"
+msgstr ""
+
+#: inc/frontend-functions.php:881
+msgid "Please enter your password"
+msgstr ""
+
+#: inc/frontend-functions.php:886
+msgid "Login"
+msgstr ""
+
+#: inc/frontend-functions.php:889
+msgid "Forgot password"
+msgstr ""
+
+#: inc/helper-functions.php:370
+msgid "make a page and name it login, put the shortcode inside it, now you have a login page!"
+msgstr ""
+
+#: inc/helper-functions.php:372
+msgid "if you are logged in, we do not show you any form, so after using shortcode in a page, just check it where you are not logged in, like other browsers!"
+msgstr ""
+
+#: inc/helper-functions.php:373
+msgid "For showing metas of user for example in profile page, like: showing phone number, username, email, nicename"
+msgstr ""
+
+#: inc/helper-functions.php:375
+msgid "For verifying your customer email, after login/register with email, you can use this shortcode: "
+msgstr ""
+
+#: inc/helper-functions.php:377
+msgid "Need more help?"
+msgstr ""
+
+#: inc/helper-functions.php:380
+msgid "Sync old Woocommerce users billing phone"
+msgstr ""
+
+#: inc/helper-functions.php:458 inc/helper-functions.php:551
 msgid "Activation code"
 msgstr ""
 
-#: login-with-phonenumber.php:4749
+#: inc/helper-functions.php:459
 msgid "Registered date"
 msgstr ""
 
-#: templates/learnpress/checkout/account-logged-in.php:23
-#, php-format
-msgid "Logged in as <a href=\"%1$s\">%2$s</a>."
+#: inc/helper-functions.php:551
+msgid "your activation code: "
 msgstr ""
 
-#: templates/learnpress/checkout/account-logged-in.php:25
+#: inc/upsell-functions.php:23
+msgid "Phone number & email OTP login"
+msgstr ""
+
+#: inc/upsell-functions.php:24
+msgid "Free gateways: Firebase, kwtSMS, Netgsm, Custom API"
+msgstr ""
+
+#: inc/upsell-functions.php:25
+msgid "WooCommerce, shortcode & Gutenberg block"
+msgstr ""
+
+#: inc/upsell-functions.php:26
+msgid "Resend cooldown & OTP attempt limits"
+msgstr ""
+
+#: inc/upsell-functions.php:27
+msgid "Premium gateways: Twilio, Vonage, MessageBird (Bird), Plivo, Sinch, Infobip, Telnyx, Bandwidth, AWS SNS, ClickSend, Textmagic, BulkSMS, SMSGlobal, Clickatell, Telesign, CM.com, Routee, SMS.to, Mitto, Mobivate, Kudosity, Burst SMS, Cellcast, Mailjet SMS, Zipwhip, Pinpoint, MSG91, 2Factor, Textlocal, Gupshup, Fast2SMS, Kaleyra, Karix, Exotel, Pinnacle SMS, TrustSignal, eSMS, SpeedSMS, Zenziva, Semaphore, Movider, ThaiBulkSMS, Unifonic, Taqnyat, Msegat, Mshastra, Oursms, SMSAPI, seven, OVHcloud, Brevo, Esendex, LINK Mobility, GatewayAPI, Messente, Lox24, SMSmode, SMS Factor, Lleida.net, SMS.RU, SMSC, SMS Aero, Turbosms, Mobizon, Africa's Talking, Termii, Hubtel, Arkesel, mNotify, Beem, Zenvia, Take Blip, Movile, Alibaba Cloud, Tencent Cloud, Huawei Cloud, Yunpian, NHN Cloud, Solapi, Aligo, Iletimerkezi, Mutlucell, Verimor, WhatsApp, Telegram"
+msgstr ""
+
+#: inc/upsell-functions.php:28
+msgid "Style panel: logo, colors, background, buttons"
+msgstr ""
+
+#: inc/upsell-functions.php:28
+msgid "Custom CSS"
+msgstr ""
+
+#: inc/upsell-functions.php:29
+msgid "Custom registration fields & default user role"
+msgstr ""
+
+#: inc/upsell-functions.php:30
+msgid "Priority support"
+msgstr ""
+
+#: inc/upsell-functions.php:37
+msgid "CAPTCHA before sending SMS (Turnstile, hCaptcha, reCAPTCHA)"
+msgstr ""
+
+#: inc/upsell-functions.php:38
+msgid "SMS usage reports with CSV export"
+msgstr ""
+
+#: inc/upsell-functions.php:39
+msgid "Telegram & email alerts for suspicious activity"
+msgstr ""
+
+#: inc/upsell-functions.php:40
+msgid "Automatic fallback: WhatsApp or voice call"
+msgstr ""
+
+#: inc/upsell-functions.php:47
+msgid "Included"
+msgstr ""
+
+#: inc/upsell-functions.php:50
+msgid "Not included"
+msgstr ""
+
+#: inc/upsell-functions.php:63 inc/upsell-functions.php:102 inc/upsell-functions.php:116
+msgid "Free vs PRO"
+msgstr ""
+
+#: inc/upsell-functions.php:68
+msgid "Free"
+msgstr ""
+
+#: inc/upsell-functions.php:83
+msgid "Coming soon to PRO"
+msgstr ""
+
+#: inc/upsell-functions.php:91
+msgid "Upgrade to PRO"
+msgstr ""
+
+#: inc/upsell-functions.php:104
+msgid "PRO is active. Thank you for supporting the plugin!"
+msgstr ""
+
+#: inc/upsell-functions.php:152
+msgid "Need Twilio, WhatsApp, MSG91 or Vonage for your OTP messages? PRO adds 15+ premium SMS gateways, custom registration fields and priority support."
+msgstr ""
+
+#: inc/upsell-functions.php:153
+msgid "Get PRO"
+msgstr ""
+
+#: inc/upsell-functions.php:154
+msgid "Compare Free vs PRO"
+msgstr ""
+
+#: inc/upsell-functions.php:155
+msgid "Hide for 30 days"
+msgstr ""
+
+#: inc/upsell-functions.php:165
+msgid "Go PRO"
+msgstr ""
+
+#: inc/webruno-promo.php:35 inc/webruno-promo.php:35
+msgid "Connect to AI"
+msgstr ""
+
+#: inc/webruno-promo.php:44
+msgid "Connect your site to an AI assistant"
+msgstr ""
+
+#: inc/webruno-promo.php:45
+msgid "Webruno CRM is a separate free plugin from the same author. It can sync your orders and form leads to a Webruno CRM account and, if you choose, let an AI assistant such as Claude or ChatGPT read and draft content on your site. Reading and editing are two separate switches and both are off by default; new items are always drafts. AI management is free for a 14-day trial and then needs a paid Webruno plan."
+msgstr ""
+
+#: inc/webruno-promo.php:46
+msgid "Nothing is installed or sent anywhere unless you choose to. This login plugin works fully without it."
+msgstr ""
+
+#: inc/webruno-promo.php:48
+msgid "Open Webruno CRM"
+msgstr ""
+
+#: inc/webruno-promo.php:50
+msgid "Activate it on the Plugins page"
+msgstr ""
+
+#: inc/webruno-promo.php:52
+msgid "View Webruno CRM and install"
+msgstr ""
+
+#: inc/webruno-promo.php:101
+msgid "New: connect your site to Claude or ChatGPT and sync leads to a CRM with the free Webruno CRM plugin (optional)."
+msgstr ""
+
+#: inc/webruno-promo.php:102
+msgid "Learn more"
+msgstr ""
+
+#: inc/webruno-promo.php:103
+msgid "Dismiss"
+msgstr ""
+
+#: gateways/class-lwp-custom-api.php:124
+msgid "Phone number is invalid"
+msgstr ""
+
+#: gateways/class-lwp-custom-api.php:127
+msgid "Invalid API key"
+msgstr ""
+
+#: gateways/class-lwp-custom-api.php:130
+msgid "Cannot send SMS to landline phone numbers"
+msgstr ""
+
+#: gateways/class-lwp-custom-api.php:133
+msgid "Api error"
+msgstr ""
+
+#: gateways/lwp-drpayamak/lwp-drpayamak.php:27 gateways/lwp-drpayamak/lwp-drpayamak.php:36
+msgid "DrPayamak"
+msgstr ""
+
+#: gateways/lwp-drpayamak/lwp-drpayamak.php:43
+msgid "Enter DrPayamak Username"
+msgstr ""
+
+#: gateways/lwp-drpayamak/lwp-drpayamak.php:44
+msgid "Enter DrPayamak Password"
+msgstr ""
+
+#: gateways/lwp-drpayamak/lwp-drpayamak.php:45
+msgid "Enter DrPayamak Sender"
+msgstr ""
+
+#: gateways/lwp-drpayamak/lwp-drpayamak.php:108
+msgid "Enter the DrPayamak username."
+msgstr ""
+
+#: gateways/lwp-drpayamak/lwp-drpayamak.php:116
+msgid "Enter the DrPayamak password."
+msgstr ""
+
+#: gateways/lwp-drpayamak/lwp-drpayamak.php:124
+msgid "Enter the sender ID for DrPayamak messages."
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:54 gateways/lwp-netgsm/lwp-netgsm.php:65
+msgid "Netgsm"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:108
+msgid "Enter Netgsm Username"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:120
+msgid "Enter Netgsm Password"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:132
+msgid "Enter Sender Name (msgheader)"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:144
+msgid "Enter Message Template (use ${code} for OTP code)"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:156
+msgid "Message Encoding"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:271
+msgid "Enter your Netgsm Username"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:284
+msgid "Enter your Netgsm Password"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:297
+msgid "Enter your Sender Name/Header (msgheader) approved by Netgsm"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:310
+msgid "Enter your message template. Use ${code} as placeholder for the OTP code."
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:323
+msgid "TR (Türkçe)"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:324
+msgid "EN (İngilizce)"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:325
+msgid "UTF-8"
+msgstr ""
+
+#: gateways/lwp-netgsm/lwp-netgsm.php:327
+msgid "Select message encoding type"
+msgstr ""
+
+#: gateways/lwp-kwtsms/lwp-kwtsms.php:42
+msgid "Enter kwtSMS API Username"
+msgstr ""
+
+#: gateways/lwp-kwtsms/lwp-kwtsms.php:43
+msgid "Enter kwtSMS API Password"
+msgstr ""
+
+#: gateways/lwp-kwtsms/lwp-kwtsms.php:44
+msgid "Enter kwtSMS SenderID"
+msgstr ""
+
+#: gateways/lwp-kwtsms/lwp-kwtsms.php:107
+msgid "Enter the kwtSMS API username."
+msgstr ""
+
+#: gateways/lwp-kwtsms/lwp-kwtsms.php:115
+msgid "Enter the kwtSMS API password."
+msgstr ""
+
+#: gateways/lwp-kwtsms/lwp-kwtsms.php:123
+msgid "Enter the sender ID for kwtSMS messages."
+msgstr ""
+
+#: gateways/lwp-webruno/lwp-webruno.php:43
+msgid "Enter Webruno Username"
+msgstr ""
+
+#: gateways/lwp-webruno/lwp-webruno.php:44
+msgid "Enter Webruno Password"
+msgstr ""
+
+#: gateways/lwp-webruno/lwp-webruno.php:45
+msgid "Enter Webruno Sender"
+msgstr ""
+
+#: gateways/lwp-webruno/lwp-webruno.php:108
+msgid "Enter the Webruno username."
+msgstr ""
+
+#: gateways/lwp-webruno/lwp-webruno.php:116
+msgid "Enter the Webruno password."
+msgstr ""
+
+#: gateways/lwp-webruno/lwp-webruno.php:124
+msgid "Enter the sender ID for Webruno messages."
+msgstr ""
+
+#: gateways/lwp-kavenegar/lwp-kavenegar.php:26
+msgid "Kavenegar"
+msgstr ""
+
+#: gateways/lwp-kavenegar/lwp-kavenegar.php:35
+msgid "kavenegar"
+msgstr ""
+
+#: gateways/lwp-kavenegar/lwp-kavenegar.php:42 gateways/lwp-kavenegar/lwp-kavenegar.php:74
+msgid "Enter Kavenegar API Key"
+msgstr ""
+
+#: gateways/lwp-kavenegar/lwp-kavenegar.php:43
+msgid "Enter Kavenegar Template"
+msgstr ""
+
+#: gateways/lwp-kavenegar/lwp-kavenegar.php:82
+msgid "Enter Kavenegar Template Name"
+msgstr ""
+
+#: gateways/lwp-kavenegar/lwp-kavenegar.php:83
+msgid "**For the validation method from the Kavenegar service."
+msgstr ""
+
+#: templates/learnpress/checkout/account-logged-in.php:27
+msgid "Logged in as %2$s."
+msgstr ""
+
+#: templates/learnpress/checkout/account-logged-in.php:33
 msgid "Log out of this account"
 msgstr ""
 
-#: templates/learnpress/checkout/account-logged-in.php:26
+#: templates/learnpress/checkout/account-logged-in.php:34
 msgid "Log out &raquo;"
-msgstr ""
-
-#. Plugin URI of the plugin/theme
-#. Author URI of the plugin/theme
-msgid "https://idehweb.com"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid ""
-"Login with phone number - sending sms - activate user by phone number - "
-"limit pages to login - register and login with ajax - modal"
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "Hamid Alinia - idehweb"
 msgstr ""
