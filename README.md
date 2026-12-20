@@ -2,7 +2,7 @@
 Contributors: glboy
 Requires at least: 5.9
 Tested up to: 7.1
-Stable tag: 1.8.87
+Stable tag: 1.8.88
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: otp login, phone number login, sms verification, otp verification, passwordless login
@@ -48,6 +48,7 @@ Works seamlessly with WordPress and is fully compatible with WooCommerce login, 
 * **kwtSMS** — Kuwait SMS gateway
 * **Netgsm** — Turkey SMS gateway
 * **Webruno SMS** — free Iranian SMS gateway, powered by Webruno
+* **Faraz SMS** — Iranian SMS gateway with pattern OTP and simple SMS fallback
 * **Custom API** — connect any SMS gateway using your own URL, headers, and body config
 
 ### 📱 PRO SMS GATEWAYS
@@ -210,7 +211,7 @@ Unlock advanced features with the [Pro version](https://idehweb.com/product/logi
 Yes. The plugin is fully compatible with WooCommerce. It replaces or extends the login and registration forms on the My Account page, checkout page, and registration forms — all without passwords.
 
 = Which SMS gateways are free? =
-Firebase, kwtSMS, Netgsm, Webruno SMS, and Custom API are free. Firebase is recommended for international sites. You can also connect any SMS provider yourself using the Custom API option.
+Firebase, kwtSMS, Netgsm, Webruno SMS, Faraz SMS, and Custom API are free. Firebase is recommended for international sites. You can also connect any SMS provider yourself using the Custom API option.
 
 = Is Firebase free to use? =
 Yes. Firebase OTP is free within Google's usage limits and is the recommended gateway for international sites.
@@ -260,6 +261,9 @@ Through the Patchstack Vulnerability Disclosure Program: [Report a vulnerability
 5. Compatible with WooCommerce checkout
 
 == Changelog ==
+
+= 1.8.88 =
+* New: added Faraz SMS gateway — free Iranian SMS OTP provider with pattern sending and simple SMS fallback
 
 = 1.8.87 =
 * New: per-IP limit on OTP code requests (default 10 per hour, configurable in settings, 0 disables) to protect SMS credits from spam. Use the idehweb_lwp_client_ip filter if your site is behind a proxy.
@@ -386,6 +390,11 @@ This plugin uses the following external services:
 - Verifies phone numbers via OTP
 - Data sent: phone number, IP address
 - [Terms](https://firebase.google.com/terms) | [Privacy](https://firebase.google.com/support/privacy)
+
+**Faraz SMS** (optional — only when Faraz SMS gateway is selected)
+- Sends OTP codes through the Faraz SMS web service
+- Data sent: phone number, OTP code, API key
+- [Documentation](https://docs.farazsms.com)
 
 **Crisp Chat** (optional, can be disabled in Settings > Installation)
 - Live chat support inside the plugin admin panel

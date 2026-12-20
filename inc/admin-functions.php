@@ -425,6 +425,7 @@ trait Admin_Functions
             ["value" => "custom","isFree" => true, "label" => __("Custom (Config Your Gateway)", 'login-with-phone-number')],
             ["value" => "kwtsms","isFree" => true, "label" => __("kwtSMS", 'login-with-phone-number')],
             ["value" => "webruno", "label" => __("Webruno", 'login-with-phone-number')],
+            ["value" => "farazsms", "isFree" => true, "label" => __("Faraz SMS", 'login-with-phone-number')],
 //            ["value" => "drpayamak", "label" => __("Drpayamak (PRO)", 'login-with-phone-number')],
 //            ["value" => "kavenegar", "label" => __("Kavenegar (PRO)", 'login-with-phone-number')],
 
