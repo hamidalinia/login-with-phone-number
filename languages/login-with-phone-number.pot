@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Login with phone number\n"
-"POT-Creation-Date: 2026-12-14 00:00+0000\n"
+"POT-Creation-Date: 2026-12-20 00:00+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -12,7 +12,7 @@ msgstr ""
 msgid "login setting"
 msgstr ""
 
-#: inc/admin-functions.php:18 inc/admin-functions.php:1691
+#: inc/admin-functions.php:18 inc/admin-functions.php:1692
 msgid "Style settings"
 msgstr ""
 
@@ -24,7 +24,7 @@ msgstr ""
 msgid "Text & localization"
 msgstr ""
 
-#: inc/admin-functions.php:107 inc/admin-functions.php:1006
+#: inc/admin-functions.php:107 inc/admin-functions.php:1007
 msgid "Select an image"
 msgstr ""
 
@@ -36,7 +36,7 @@ msgstr ""
 msgid "ex: cover, contain, 100%, 100px ..."
 msgstr ""
 
-#: inc/admin-functions.php:138 inc/admin-functions.php:1145
+#: inc/admin-functions.php:138 inc/admin-functions.php:1146
 msgid "button border color"
 msgstr ""
 
@@ -44,39 +44,39 @@ msgstr ""
 msgid "0px 0px 0px 0px"
 msgstr ""
 
-#: inc/admin-functions.php:182 inc/admin-functions.php:1153
+#: inc/admin-functions.php:182 inc/admin-functions.php:1154
 msgid "secondary button background color"
 msgstr ""
 
-#: inc/admin-functions.php:191 inc/admin-functions.php:1154
+#: inc/admin-functions.php:191 inc/admin-functions.php:1155
 msgid "secondary button border color"
 msgstr ""
 
-#: inc/admin-functions.php:222 inc/admin-functions.php:1157
+#: inc/admin-functions.php:222 inc/admin-functions.php:1158
 msgid "secondary button text color"
 msgstr ""
 
-#: inc/admin-functions.php:231 inc/admin-functions.php:1162
+#: inc/admin-functions.php:231 inc/admin-functions.php:1163
 msgid "input background color"
 msgstr ""
 
-#: inc/admin-functions.php:241 inc/admin-functions.php:1163
+#: inc/admin-functions.php:241 inc/admin-functions.php:1164
 msgid "input border color"
 msgstr ""
 
-#: inc/admin-functions.php:267 inc/admin-functions.php:1166
+#: inc/admin-functions.php:267 inc/admin-functions.php:1167
 msgid "input text color"
 msgstr ""
 
-#: inc/admin-functions.php:285 inc/admin-functions.php:1168
+#: inc/admin-functions.php:285 inc/admin-functions.php:1169
 msgid "input placeholder color"
 msgstr ""
 
-#: inc/admin-functions.php:294 inc/admin-functions.php:1171
+#: inc/admin-functions.php:294 inc/admin-functions.php:1172
 msgid "box background color"
 msgstr ""
 
-#: inc/admin-functions.php:304 inc/admin-functions.php:322 inc/admin-functions.php:1175
+#: inc/admin-functions.php:304 inc/admin-functions.php:322 inc/admin-functions.php:1176
 msgid "label text color"
 msgstr ""
 
@@ -120,683 +120,687 @@ msgstr ""
 msgid "Webruno"
 msgstr ""
 
-#: inc/admin-functions.php:428
-msgid "Drpayamak (PRO)"
+#: inc/admin-functions.php:428 gateways/lwp-farazsms/lwp-farazsms.php:27 gateways/lwp-farazsms/lwp-farazsms.php:36
+msgid "Faraz SMS"
 msgstr ""
 
 #: inc/admin-functions.php:429
+msgid "Drpayamak (PRO)"
+msgstr ""
+
+#: inc/admin-functions.php:430
 msgid "Kavenegar (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:431
+#: inc/admin-functions.php:432
 msgid "Twilio (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:432
+#: inc/admin-functions.php:433
 msgid "Msg91 (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:433
+#: inc/admin-functions.php:434
 msgid "Whatsapp Meta (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:434
+#: inc/admin-functions.php:435
 msgid "Ultramsg - Whatsapp third-party (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:435
+#: inc/admin-functions.php:436
 msgid "Telegram (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:436
+#: inc/admin-functions.php:437
 msgid "Alibabacloud (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:437
+#: inc/admin-functions.php:438
 msgid "2factor (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:438
+#: inc/admin-functions.php:439
 msgid "Farazsms (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:439
+#: inc/admin-functions.php:440
 msgid "Mellipayamak (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:440
+#: inc/admin-functions.php:441
 msgid "SMS.ir (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:441
+#: inc/admin-functions.php:442
 msgid "MessageBird (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:442
+#: inc/admin-functions.php:443
 msgid "Mshastra (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:443
+#: inc/admin-functions.php:444
 msgid "Netgsm (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:444
+#: inc/admin-functions.php:445
 msgid "Taqnyat (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:445
+#: inc/admin-functions.php:446
 msgid "Textlocal (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:446
+#: inc/admin-functions.php:447
 msgid "Trustsignal (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:447
+#: inc/admin-functions.php:448
 msgid "Vonage (PRO)"
 msgstr ""
 
-#: inc/admin-functions.php:448
+#: inc/admin-functions.php:449
 msgid "System default"
 msgstr ""
 
-#: inc/admin-functions.php:497
+#: inc/admin-functions.php:498
 msgid "enter Firebase api"
 msgstr ""
 
-#: inc/admin-functions.php:497
+#: inc/admin-functions.php:498
 msgid "Firebase config help - documentation"
 msgstr ""
 
-#: inc/admin-functions.php:518
+#: inc/admin-functions.php:519
 msgid "Enter Firebase config"
 msgstr ""
 
-#: inc/admin-functions.php:637
+#: inc/admin-functions.php:638
 msgid "Choose a country..."
 msgstr ""
 
-#: inc/admin-functions.php:647
+#: inc/admin-functions.php:648
 msgid "Ex: 9120539945"
 msgstr ""
 
-#: inc/admin-functions.php:654
+#: inc/admin-functions.php:655
 msgid "Authenticate"
 msgstr ""
 
-#: inc/admin-functions.php:654
+#: inc/admin-functions.php:655
 msgid "Activate SMS login"
 msgstr ""
 
-#: inc/admin-functions.php:656 inc/frontend-functions.php:349 inc/frontend-functions.php:748
+#: inc/admin-functions.php:657 inc/frontend-functions.php:349 inc/frontend-functions.php:748
 msgid "Activate"
 msgstr ""
 
-#: inc/admin-functions.php:656
+#: inc/admin-functions.php:657
 msgid "Activate account"
 msgstr ""
 
-#: inc/admin-functions.php:685
+#: inc/admin-functions.php:686
 msgid "enter custom url"
 msgstr ""
 
-#: inc/admin-functions.php:685
+#: inc/admin-functions.php:686
 msgid "Custom config help - documentation"
 msgstr ""
 
-#: inc/admin-functions.php:709
+#: inc/admin-functions.php:710
 msgid "enter request method"
 msgstr ""
 
-#: inc/admin-functions.php:720
+#: inc/admin-functions.php:721
 msgid "enter header of request in json"
 msgstr ""
 
-#: inc/admin-functions.php:732
+#: inc/admin-functions.php:733
 msgid "enter body of request in json"
 msgstr ""
 
-#: inc/admin-functions.php:743
+#: inc/admin-functions.php:744
 msgid "enter smstext , you can use ${code}"
 msgstr ""
 
-#: inc/admin-functions.php:756
+#: inc/admin-functions.php:757
 msgid "I want user login with email"
 msgstr ""
 
-#: inc/admin-functions.php:767
+#: inc/admin-functions.php:768
 msgid "I want user enter email after verifying phone number"
 msgstr ""
 
-#: inc/admin-functions.php:779
+#: inc/admin-functions.php:780
 msgid "I want to enable registration"
 msgstr ""
 
-#: inc/admin-functions.php:801
+#: inc/admin-functions.php:802
 msgid "I want user login with password too"
 msgstr ""
 
-#: inc/admin-functions.php:814
+#: inc/admin-functions.php:815
 msgid "enter redirect url"
 msgstr ""
 
-#: inc/admin-functions.php:825
+#: inc/admin-functions.php:826
 msgid "enter length of activation code"
 msgstr ""
 
-#: inc/admin-functions.php:836
+#: inc/admin-functions.php:837
 msgid "max wrong OTP attempts before the code is invalidated and user must request a new one"
 msgstr ""
 
-#: inc/admin-functions.php:847
+#: inc/admin-functions.php:848
 msgid "max code requests per IP address per hour (protects your SMS credits from spam). 0 = no limit"
 msgstr ""
 
-#: inc/admin-functions.php:856
+#: inc/admin-functions.php:857
 msgid "enter login message"
 msgstr ""
 
-#: inc/admin-functions.php:867
+#: inc/admin-functions.php:868
 msgid "I want to set phone number as username and nickname"
 msgstr ""
 
-#: inc/admin-functions.php:879 inc/admin-functions.php:1220
+#: inc/admin-functions.php:880 inc/admin-functions.php:1221
 msgid "Default username"
 msgstr ""
 
-#: inc/admin-functions.php:890 inc/admin-functions.php:1221
+#: inc/admin-functions.php:891 inc/admin-functions.php:1222
 msgid "Default nickname"
 msgstr ""
 
-#: inc/admin-functions.php:901
+#: inc/admin-functions.php:902
 msgid "I want to enable timer after user entered phone number and clicked on submit"
 msgstr ""
 
-#: inc/admin-functions.php:911 inc/admin-functions.php:1223
+#: inc/admin-functions.php:912 inc/admin-functions.php:1224
 msgid "Timer count"
 msgstr ""
 
-#: inc/admin-functions.php:923
+#: inc/admin-functions.php:924
 msgid "I want to show some terms & conditions for user to accept it, when he/she wants to register "
 msgstr ""
 
-#: inc/admin-functions.php:931 inc/frontend-functions.php:273 inc/frontend-functions.php:442
+#: inc/admin-functions.php:932 inc/frontend-functions.php:273 inc/frontend-functions.php:442
 msgid "By submitting, you agree to the {terms_link} and {privacy_link}"
 msgstr ""
 
-#: inc/admin-functions.php:934
+#: inc/admin-functions.php:935
 msgid "use {terms_link} and {privacy_link} in your text — they will be replaced with the actual Terms and Privacy Policy links"
 msgstr ""
 
-#: inc/admin-functions.php:941
+#: inc/admin-functions.php:942
 msgid "#"
 msgstr ""
 
-#: inc/admin-functions.php:944
+#: inc/admin-functions.php:945
 msgid "enter term and condition link"
 msgstr ""
 
-#: inc/admin-functions.php:951
+#: inc/admin-functions.php:952
 msgid "enter privacy policy link"
 msgstr ""
 
-#: inc/admin-functions.php:959
+#: inc/admin-functions.php:960
 msgid "Accept/Check by default. "
 msgstr ""
 
-#: inc/admin-functions.php:973
+#: inc/admin-functions.php:974
 msgid "select default role"
 msgstr ""
 
-#: inc/admin-functions.php:1016
+#: inc/admin-functions.php:1017
 msgid "I want disable closing action and (x) button on pop up and force user to login"
 msgstr ""
 
-#: inc/admin-functions.php:1026
+#: inc/admin-functions.php:1027
 msgid "I want the form shows automatically with out clicking any button, also you can use class \"lwp-open-form\""
 msgstr ""
 
-#: inc/admin-functions.php:1038
+#: inc/admin-functions.php:1039
 msgid "I want form shows on page in fix position"
 msgstr ""
 
-#: inc/admin-functions.php:1048
+#: inc/admin-functions.php:1049
 msgid "I want the login/register form to show on all pages"
 msgstr ""
 
-#: inc/admin-functions.php:1067
+#: inc/admin-functions.php:1068
 msgid "Warning: To enable login via phone number, you need to activate an SMS gateway. For a more efficient and cost-effective solution, consider using the WhatsApp OTP gateway. Check out our WhatsApp packages for more details. %1$sClick here to configure your gateway settings.%2$s"
 msgstr ""
 
-#: inc/admin-functions.php:1130
+#: inc/admin-functions.php:1131
 msgid "Enable custom styles"
 msgstr ""
 
-#: inc/admin-functions.php:1131
+#: inc/admin-functions.php:1132
 msgid "Show login/register form in all pages"
 msgstr ""
 
-#: inc/admin-functions.php:1132
+#: inc/admin-functions.php:1133
 msgid "Enable fix position"
 msgstr ""
 
-#: inc/admin-functions.php:1133
+#: inc/admin-functions.php:1134
 msgid "Enable auto pop up form"
 msgstr ""
 
-#: inc/admin-functions.php:1134
+#: inc/admin-functions.php:1135
 msgid "Disable close (X) button"
 msgstr ""
 
-#: inc/admin-functions.php:1137
+#: inc/admin-functions.php:1138
 msgid "Logo"
 msgstr ""
 
-#: inc/admin-functions.php:1138
+#: inc/admin-functions.php:1139
 msgid "Fix background"
 msgstr ""
 
-#: inc/admin-functions.php:1139
+#: inc/admin-functions.php:1140
 msgid "fix background opacity"
 msgstr ""
 
-#: inc/admin-functions.php:1140
+#: inc/admin-functions.php:1141
 msgid "fix background size"
 msgstr ""
 
-#: inc/admin-functions.php:1143
+#: inc/admin-functions.php:1144
 msgid "Primary button"
 msgstr ""
 
-#: inc/admin-functions.php:1144 inc/admin-functions.php:1822
+#: inc/admin-functions.php:1145 inc/admin-functions.php:1823
 msgid "button background color"
 msgstr ""
 
-#: inc/admin-functions.php:1146
+#: inc/admin-functions.php:1147
 msgid "button border radius"
 msgstr ""
 
-#: inc/admin-functions.php:1147
+#: inc/admin-functions.php:1148
 msgid "button border width"
 msgstr ""
 
-#: inc/admin-functions.php:1148 inc/admin-functions.php:1832
+#: inc/admin-functions.php:1149 inc/admin-functions.php:1833
 msgid "button text color"
 msgstr ""
 
-#: inc/admin-functions.php:1149
+#: inc/admin-functions.php:1150
 msgid "button padding"
 msgstr ""
 
-#: inc/admin-functions.php:1151
+#: inc/admin-functions.php:1152
 msgid "Secondary button"
 msgstr ""
 
-#: inc/admin-functions.php:1155
+#: inc/admin-functions.php:1156
 msgid "secondary button border radius"
 msgstr ""
 
-#: inc/admin-functions.php:1156
+#: inc/admin-functions.php:1157
 msgid "secondary button border width"
 msgstr ""
 
-#: inc/admin-functions.php:1160
+#: inc/admin-functions.php:1161
 msgid "Inputs"
 msgstr ""
 
-#: inc/admin-functions.php:1164
+#: inc/admin-functions.php:1165
 msgid "input border radius"
 msgstr ""
 
-#: inc/admin-functions.php:1165
+#: inc/admin-functions.php:1166
 msgid "input border width"
 msgstr ""
 
-#: inc/admin-functions.php:1167
+#: inc/admin-functions.php:1168
 msgid "input padding"
 msgstr ""
 
-#: inc/admin-functions.php:1170
+#: inc/admin-functions.php:1171
 msgid "Box"
 msgstr ""
 
-#: inc/admin-functions.php:1174
+#: inc/admin-functions.php:1175
 msgid "Labels"
 msgstr ""
 
-#: inc/admin-functions.php:1176
+#: inc/admin-functions.php:1177
 msgid "label font size"
 msgstr ""
 
-#: inc/admin-functions.php:1179
+#: inc/admin-functions.php:1180
 msgid "Titles"
 msgstr ""
 
-#: inc/admin-functions.php:1180
+#: inc/admin-functions.php:1181
 msgid "title color"
 msgstr ""
 
-#: inc/admin-functions.php:1181
+#: inc/admin-functions.php:1182
 msgid "title font size"
 msgstr ""
 
-#: inc/admin-functions.php:1188
+#: inc/admin-functions.php:1189
 msgid "Enable phone number login"
 msgstr ""
 
-#: inc/admin-functions.php:1190
+#: inc/admin-functions.php:1191
 msgid "Enter api key"
 msgstr ""
 
-#: inc/admin-functions.php:1191
+#: inc/admin-functions.php:1192
 msgid "Country code accepted in front"
 msgstr ""
 
-#: inc/admin-functions.php:1192
+#: inc/admin-functions.php:1193
 msgid "Default Country"
 msgstr ""
 
-#: inc/admin-functions.php:1193
+#: inc/admin-functions.php:1194
 msgid "Hide country prefix"
 msgstr ""
 
-#: inc/admin-functions.php:1194
+#: inc/admin-functions.php:1195
 msgid "Store numbers with country code"
 msgstr ""
 
-#: inc/admin-functions.php:1196
+#: inc/admin-functions.php:1197
 msgid "sms default gateway"
 msgstr ""
 
-#: inc/admin-functions.php:1198
+#: inc/admin-functions.php:1199
 msgid "Firebase api"
 msgstr ""
 
-#: inc/admin-functions.php:1199
+#: inc/admin-functions.php:1200
 msgid "Firebase config"
 msgstr ""
 
-#: inc/admin-functions.php:1200
+#: inc/admin-functions.php:1201
 msgid "Custom api url"
 msgstr ""
 
-#: inc/admin-functions.php:1201
+#: inc/admin-functions.php:1202
 msgid "Custom api method"
 msgstr ""
 
-#: inc/admin-functions.php:1202
+#: inc/admin-functions.php:1203
 msgid "Custom api header"
 msgstr ""
 
-#: inc/admin-functions.php:1203
+#: inc/admin-functions.php:1204
 msgid "Custom api body"
 msgstr ""
 
-#: inc/admin-functions.php:1204
+#: inc/admin-functions.php:1205
 msgid "Custom api sms text"
 msgstr ""
 
-#: inc/admin-functions.php:1208
+#: inc/admin-functions.php:1209
 msgid "Enable email login"
 msgstr ""
 
-#: inc/admin-functions.php:1209
+#: inc/admin-functions.php:1210
 msgid "Force to get email after phone number"
 msgstr ""
 
-#: inc/admin-functions.php:1212
+#: inc/admin-functions.php:1213
 msgid "Enable user registration"
 msgstr ""
 
-#: inc/admin-functions.php:1213
+#: inc/admin-functions.php:1214
 msgid "Enable password login"
 msgstr ""
 
-#: inc/admin-functions.php:1214
+#: inc/admin-functions.php:1215
 msgid "Enter redirect url"
 msgstr ""
 
-#: inc/admin-functions.php:1215
+#: inc/admin-functions.php:1216
 msgid "Enter length of activation code"
 msgstr ""
 
-#: inc/admin-functions.php:1216
+#: inc/admin-functions.php:1217
 msgid "Max OTP attempts"
 msgstr ""
 
-#: inc/admin-functions.php:1217
+#: inc/admin-functions.php:1218
 msgid "Max OTP requests per IP (per hour)"
 msgstr ""
 
-#: inc/admin-functions.php:1218
+#: inc/admin-functions.php:1219
 msgid "Enter login message"
 msgstr ""
 
-#: inc/admin-functions.php:1219
+#: inc/admin-functions.php:1220
 msgid "use phone number for username"
 msgstr ""
 
-#: inc/admin-functions.php:1222
+#: inc/admin-functions.php:1223
 msgid "Enable timer"
 msgstr ""
 
-#: inc/admin-functions.php:1225
+#: inc/admin-functions.php:1226
 msgid "Enable accept term & conditions"
 msgstr ""
 
-#: inc/admin-functions.php:1226
+#: inc/admin-functions.php:1227
 msgid "Text of term & conditions part"
 msgstr ""
 
-#: inc/admin-functions.php:1227
+#: inc/admin-functions.php:1228
 msgid "Link of term & conditions"
 msgstr ""
 
-#: inc/admin-functions.php:1228
+#: inc/admin-functions.php:1229
 msgid "Link of privacy policy"
 msgstr ""
 
-#: inc/admin-functions.php:1229
+#: inc/admin-functions.php:1230
 msgid "Check term & conditions by default?"
 msgstr ""
 
-#: inc/admin-functions.php:1231
+#: inc/admin-functions.php:1232
 msgid "Default Role"
 msgstr ""
 
-#: inc/admin-functions.php:1234
+#: inc/admin-functions.php:1235
 msgid "Shortcode and Template Tag"
 msgstr ""
 
-#: inc/admin-functions.php:1235
+#: inc/admin-functions.php:1236
 msgid "Enable online support"
 msgstr ""
 
-#: inc/admin-functions.php:1236
+#: inc/admin-functions.php:1237
 msgid "Enable usage tracking"
 msgstr ""
 
-#: inc/admin-functions.php:1238
+#: inc/admin-functions.php:1239
 msgid "Disable automatic placeholder"
 msgstr ""
 
-#: inc/admin-functions.php:1239
+#: inc/admin-functions.php:1240
 msgid "Enable localization"
 msgstr ""
 
-#: inc/admin-functions.php:1240
+#: inc/admin-functions.php:1241
 msgid "Title of login form (with phone number)"
 msgstr ""
 
-#: inc/admin-functions.php:1241
+#: inc/admin-functions.php:1242
 msgid "Title of login form (with email)"
 msgstr ""
 
-#: inc/admin-functions.php:1242
+#: inc/admin-functions.php:1243
 msgid "Placeholder of phone number field"
 msgstr ""
 
-#: inc/admin-functions.php:1243
+#: inc/admin-functions.php:1244
 msgid "Firebase option title"
 msgstr ""
 
-#: inc/admin-functions.php:1244
+#: inc/admin-functions.php:1245
 msgid "Custom option title"
 msgstr ""
 
-#: inc/admin-functions.php:1288 inc/admin-functions.php:1644
+#: inc/admin-functions.php:1289 inc/admin-functions.php:1645
 msgid "1. create a page and name it login or register or what ever"
 msgstr ""
 
-#: inc/admin-functions.php:1290 inc/admin-functions.php:1645
+#: inc/admin-functions.php:1291 inc/admin-functions.php:1646
 msgid "2. copy this shortcode <code>[idehweb_lwp]</code> and paste in the page you created at step 1"
 msgstr ""
 
-#: inc/admin-functions.php:1293 inc/admin-functions.php:1646
+#: inc/admin-functions.php:1294 inc/admin-functions.php:1647
 msgid "3. now, that is your login page. check your login page with other device or browser that you are not logged in!"
 msgstr ""
 
-#: inc/admin-functions.php:1296 inc/admin-functions.php:1649
+#: inc/admin-functions.php:1297 inc/admin-functions.php:1650
 msgid "for more information visit: "
 msgstr ""
 
-#: inc/admin-functions.php:1297 inc/frontend-functions.php:647
+#: inc/admin-functions.php:1298 inc/frontend-functions.php:647
 msgid "Login with phone number"
 msgstr ""
 
-#: inc/admin-functions.php:1302
+#: inc/admin-functions.php:1303
 msgid "got it"
 msgstr ""
 
-#: inc/admin-functions.php:1310
+#: inc/admin-functions.php:1311
 msgid "Login with phone number settings"
 msgstr ""
 
-#: inc/admin-functions.php:1318 inc/admin-functions.php:1699 inc/admin-functions.php:1757
+#: inc/admin-functions.php:1319 inc/admin-functions.php:1700 inc/admin-functions.php:1758
 msgid "Settings saved."
 msgstr ""
 
-#: inc/admin-functions.php:1333
+#: inc/admin-functions.php:1334
 msgid "General"
 msgstr ""
 
-#: inc/admin-functions.php:1335
+#: inc/admin-functions.php:1336
 msgid "Gateway"
 msgstr ""
 
-#: inc/admin-functions.php:1337
+#: inc/admin-functions.php:1338
 msgid "Form"
 msgstr ""
 
-#: inc/admin-functions.php:1339
+#: inc/admin-functions.php:1340
 msgid "Installation"
 msgstr ""
 
-#: inc/admin-functions.php:1342
+#: inc/admin-functions.php:1343
 msgid "documentation"
 msgstr ""
 
-#: inc/admin-functions.php:1361 inc/admin-functions.php:1720 inc/admin-functions.php:1779
+#: inc/admin-functions.php:1362 inc/admin-functions.php:1721 inc/admin-functions.php:1780
 msgid "Save Changes"
 msgstr ""
 
-#: inc/admin-functions.php:1379
+#: inc/admin-functions.php:1380
 msgid "Please, Answer us to help you setup this plugin:"
 msgstr ""
 
-#: inc/admin-functions.php:1385
+#: inc/admin-functions.php:1386
 msgid "My website users come from special countries"
 msgstr ""
 
-#: inc/admin-functions.php:1389
+#: inc/admin-functions.php:1390
 msgid "My website users come from one country"
 msgstr ""
 
-#: inc/admin-functions.php:1394
+#: inc/admin-functions.php:1395
 msgid "I am working internationally, my website users come from many countries"
 msgstr ""
 
-#: inc/admin-functions.php:1401 inc/admin-functions.php:1423 inc/admin-functions.php:1440
+#: inc/admin-functions.php:1402 inc/admin-functions.php:1424 inc/admin-functions.php:1441
 msgid "Back"
 msgstr ""
 
-#: inc/admin-functions.php:1404
+#: inc/admin-functions.php:1405
 msgid "Please, Choose the countries your users come from:"
 msgstr ""
 
-#: inc/admin-functions.php:1443
+#: inc/admin-functions.php:1444
 msgid "Use international gateways like Firebase, Twilio or..."
 msgstr ""
 
-#: inc/admin-functions.php:1445
+#: inc/admin-functions.php:1446
 msgid "You can even use multiple gateways at once. So you let your customers to choose the gateway they want to get sms from."
 msgstr ""
 
-#: inc/admin-functions.php:1447
+#: inc/admin-functions.php:1448
 msgid "Firebase is free."
 msgstr ""
 
-#: inc/admin-functions.php:1449
+#: inc/admin-functions.php:1450
 msgid "Also you can buy other sms gateways from add-ons part."
 msgstr ""
 
-#: inc/admin-functions.php:1654
+#: inc/admin-functions.php:1655
 msgid "got it "
 msgstr ""
 
-#: inc/admin-functions.php:1749
+#: inc/admin-functions.php:1750
 msgid "Localization settings"
 msgstr ""
 
-#: inc/admin-functions.php:1796
+#: inc/admin-functions.php:1797
 msgid "Login With Phone Number"
 msgstr ""
 
-#: inc/admin-functions.php:1811
+#: inc/admin-functions.php:1812
 msgid "enable custom styles"
 msgstr ""
 
-#: inc/admin-functions.php:1841
+#: inc/admin-functions.php:1842
 msgid "Store numbers with country code?"
 msgstr ""
 
-#: inc/admin-functions.php:1842
+#: inc/admin-functions.php:1843
 msgid "Only disable this if your site serves users from a single country. Make sure a default country is selected above."
 msgstr ""
 
-#: inc/admin-functions.php:1853
+#: inc/admin-functions.php:1854
 msgid "I want online support be active"
 msgstr ""
 
-#: inc/admin-functions.php:1873
+#: inc/admin-functions.php:1874
 msgid "Help improve this plugin by enabling anonymous usage tracking (Microsoft Clarity)."
 msgstr ""
 
-#: inc/admin-functions.php:1875
+#: inc/admin-functions.php:1876
 msgid "We only track usage on this plugin’s admin pages. No visitor or personal data is collected."
 msgstr ""
 
-#: inc/admin-functions.php:1886
+#: inc/admin-functions.php:1887
 msgid "Turn off automatic placeholder based on country"
 msgstr ""
 
-#: inc/admin-functions.php:1898
+#: inc/admin-functions.php:1899
 msgid "enable localization"
 msgstr ""
 
-#: inc/admin-functions.php:1912 inc/admin-functions.php:1926 inc/frontend-functions.php:517
+#: inc/admin-functions.php:1913 inc/admin-functions.php:1927 inc/frontend-functions.php:517
 msgid "Login / register"
 msgstr ""
 
-#: inc/admin-functions.php:1937
+#: inc/admin-functions.php:1938
 msgid "If empty, a valid example number for the selected country will be shown"
 msgstr ""
 
-#: inc/admin-functions.php:1948 inc/admin-functions.php:1958
+#: inc/admin-functions.php:1949 inc/admin-functions.php:1959
 msgid "Show firebase title when use multiple gateway"
 msgstr ""
 
-#: inc/admin-functions.php:1965 inc/upsell-functions.php:69
+#: inc/admin-functions.php:1966 inc/upsell-functions.php:69
 msgid "PRO"
 msgstr ""
 
@@ -1430,6 +1434,46 @@ msgstr ""
 
 #: gateways/lwp-kavenegar/lwp-kavenegar.php:83
 msgid "**For the validation method from the Kavenegar service."
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:43
+msgid "Enter Faraz SMS API Key"
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:44
+msgid "Enter Faraz SMS Line Number"
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:45
+msgid "Enter Faraz SMS Pattern Code"
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:46
+msgid "Enter Faraz SMS Variable Name"
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:85
+msgid "Your verification code: %s"
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:142
+msgid "Enter the Faraz SMS API Key from the panel (Api-Key header)."
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:150
+msgid "Enter the Faraz SMS line number used as the sender."
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:158
+msgid "Enter the Faraz SMS pattern code for OTP login. Leave empty to send a simple SMS instead."
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:159
+msgid "**Pattern sending is recommended for OTP verification."
+msgstr ""
+
+#: gateways/lwp-farazsms/lwp-farazsms.php:167
+msgid "Enter the pattern variable name that receives the OTP code. Default: var1"
 msgstr ""
 
 #: templates/learnpress/checkout/account-logged-in.php:27
